@@ -10,6 +10,10 @@
 - This repo keeps only public-safe company research.
 - Private application, referral, interview, or self-evaluation notes should stay outside this repo.
 
+## company subtargets
+- [DGX Cloud QA / SDET, JR2017224](nvidia-dgx-cloud-sdet.md) - applied 2026-05-16; HR/recruiting auto-recommended; moved to interview stage 2026-05-26
+- [DGX Cloud Team & Product Deep Dive](nvidia-dgx-cloud-team.md) - comprehensive research on DGX Cloud architecture, strategy, and team context
+
 ## current hypothesis
 - This is a more practical NVIDIA application than the previous US-based AI Agent Runtime role because it is listed for China Remote and asks for 3+ years rather than L5/L6 12+ years.
 - It is also a less exact technical match. The role is test development for NVIDIA networking and interconnect products, not AI agent runtime or LLM infrastructure.
@@ -66,7 +70,7 @@
 
 ## resume positioning
 - Lead with: Test automation, infrastructure validation, Linux/Python/C++ debugging, hybrid local/cloud servers, GPU/HPC operations, verification code.
-- Keep visible: Microsoft Azure production support, iFlytek big-data platform, xcc test coverage / clang validation, yallm compatibility/integration tests, local+cloud AI infrastructure.
+- Keep visible: Microsoft Azure production support, iFlytek big-data platform, xcc CPython/self-bootstrap and clang validation, yallm compatibility/integration tests, local+cloud AI infrastructure.
 - Move lower: AI agent runtime branding, biology, research identity.
 - Avoid: making the CV read as pure LLM/agent research; this role is hardware-release test development.
 

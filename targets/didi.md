@@ -4,7 +4,9 @@
 - name: Didi Chuxing / 滴滴出行
 - type: company — team-level (Autonomous Driving — Simulation Platform)
 - source: official job board (internal referral via share link)
-- current status: applied
+- current status: interview stage — reopened after referral clarification
+- position: 仿真云平台研发工程师 (JR20260423008)
+- HR contact: 陈娟 (alinachen)
 
 ## note on scope
 - This repo keeps only public-safe company research.
@@ -66,16 +68,42 @@
 - Ask about the team's relationship with the AD perception/planning teams — do they act as internal platform/SRE or as infrastructure product owners?
 - Ask what went wrong before that the team is now trying to fix.
 
+## process signal read
+- date: 2026-05-15
+- stage: 用人部评估 (hiring department evaluation) — rejected pre-interview
+- stated reason: "暂无合适人选岗位" (no suitable position/candidate match)
+- HR: 陈娟 (alinachen)
+- channel: internal referral — the referrer received a standard rejection notice with CNPS satisfaction survey
+- update:
+  - Referral follow-up surfaced the real concern: the hiring side worried that a PhD candidate may prefer research over engineering.
+  - The concern was not a hard technical mismatch. It was a positioning gap: the resume did not make the user's engineering motivation and engineering delivery evidence explicit enough.
+  - After the referral clarified this point, the process moved into interview stage.
+- assessment:
+  - Rejection happened after 简历评估 (resume screening) → 用人部评估 (hiring team eval), which means the resume made it past the first HR screen but failed at the hiring team's review.
+  - This was a resume-positioning wall, not necessarily a capability wall.
+  - The highest-priority interview risk is now motivational fit: the user must directly show that the desired work is platform engineering, not research continuation.
+  - Secondary risks remain:
+    1. **Experience depth mismatch**: the JD asks for "1+ year high-performance backend" and the role is senior — the user's resume may not show enough production backend/ops experience specifically in distributed systems or cloud platforms, despite strong adjacent skills.
+    2. **Domain gap**: the role is about autonomous-driving simulation workflows. The user has adjacent AI infra / GPU / tooling experience, but not direct AD simulation background.
+- uncertainty:
+  - how much the hiring manager still worries about PhD-to-engineering motivation after referral clarification
+  - whether the team will screen mostly for production distributed-systems depth, AD simulation domain depth, or general systems ability
+  - whether the user's compiler/xcc work will be read as low-level systems strength or as a signal away from platform delivery
+
+## prior hypothesis update
+- The earlier "closed" decision was too pessimistic. The process reopened because the internal referral could clarify intent that the resume failed to convey.
+- The core interview thesis should be: the PhD background adds problem-framing and systems rigor, but the user's current preference is engineering platforms: scheduling, runtime, caching, observability, reproducibility, and reliability.
+- The user should not lead with research identity. Lead with engineering artifacts, tradeoffs, debugging loops, and shipped/usable systems.
+
 ## decision
-- current recommendation: proceed — the JD genuinely aligns with the profile (distributed systems, PaaS, compiler, GPU inference, Rust/Python/C++), and the team seems to be growing
-- what would change my mind:
-  - signals that the team is a run-of-the-mill backend team disguised as platform engineering
-  - evidence that GPU/compiler/infra depth would not be valued in practice
-  - workplace culture red flags from first-hand conversations
+- current recommendation: pursue actively.
+- reason: the role's actual work surface — distributed simulation cloud, multi-tenant scheduling, heterogeneous compute, inference caching, and high-performance backend — is a credible engineering fit if the user frames the story correctly.
 - next step:
-  - submit application (already done via internal referral share link)
-  - prepare for conversation rounds
-  - keep this file as public-safe research; keep private notes outside this repo
+  - prepare a direct answer to "博士为什么不做科研 / 为什么做工程".
+  - prepare project stories around GPU/model-serving infrastructure, agent/runtime tooling, protocol compatibility, xcc verification, and production-style root-cause debugging.
+  - prepare a system-design discussion for a multi-tenant autonomous-driving offline simulation platform.
+  - prepare questions that test whether the team owns scheduler/framework/cache architecture or mostly executes platform maintenance.
 
 ## sources
-- https://talent.didiglobal.com/neitui/jobDetail?shareCode=f8cc9734bcf84a038becbb2364f1134f&jdId=63407
+- (original JD) https://talent.didiglobal.com/neitui/jobDetail?shareCode=f8cc9734bcf84a038becbb2364f1134f&jdId=63407
+- rejection notice received 2026-05-15 via internal referral channel
