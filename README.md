@@ -36,6 +36,7 @@ The project is intentionally low-tech:
 - `skills/career-engine/SKILL.md`: installable main skill
 - `skills/career-engine/references/loop.md`: field loop and artifact model
 - `skills/career-engine/references/recruiter-scam-triage.md`: inbound recruiter scam triage checklist
+- `skills/career-engine/references/infra-github-fieldwork.md`: public GitHub samples for understanding infrastructure work
 - `skills/workplace-sensing/SKILL.md`
 - `skills/informational-interview/SKILL.md`
 - `skills/post-interview-analysis/SKILL.md`

@@ -46,6 +46,8 @@ Detailed loop: `references/loop.md`
 
 Recruiter scam triage: `references/recruiter-scam-triage.md`
 
+Infra GitHub fieldwork: `references/infra-github-fieldwork.md`
+
 ## Default outputs
 
 Prefer markdown outputs such as:
