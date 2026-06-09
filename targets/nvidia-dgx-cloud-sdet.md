@@ -5,7 +5,7 @@
 - parent target: NVIDIA
 - type: company subteam - role-level (Senior DGX Cloud Test Development Engineer, SDET, JR2017224)
 - source: NVIDIA HR/recruiting recommendation based on profile-match description; official NVIDIA Workday posting
-- current status: interview stage (received invitation 2026-05-26)
+- current status: declined by system 2026-06-08 after interview
 - interview prep artifact: `nvidia-dgx-cloud-sdet-interview-prep-v2.md`
 - interview script artifact: `nvidia-dgx-cloud-sdet-interview-script.md`
 - team & product deep dive: `nvidia-dgx-cloud-team.md`
@@ -22,6 +22,81 @@
 - This is a stronger NVIDIA fit than the older networking/interconnect test-development target because the JD directly names AI-assisted QA, cloud-native systems, Kubernetes, observability, large-scale failure testing, and NVIDIA GPU/GPU-accelerated software.
 - The likely team is close to DGX Cloud platform quality: managed GPU clusters, Kubernetes control planes, workload/resource management, observability, regression, reliability, and customer-issue reproduction.
 - The role may be valuable as a company subteam target even if the application does not convert, because it points to a concrete NVIDIA org where the user's GPU infrastructure, BioNeMo, SGLang, test harness, and cloud validation evidence make sense.
+
+## post-interview outcome - 2026-06-08 declined
+
+### direct evidence
+- Interview took place before the 2026-06-08 system decline.
+- Written/assessment content was mostly basic. Notable items the user remembered:
+  - binary tree preorder/postorder traversal
+  - multi-process resource contention
+  - mostly multiple-choice questions
+- Interview questions emphasized practical fundamentals:
+  - basic Linux operations
+  - recursively finding all text files under a folder containing a given English word
+  - checking which processes are using a file
+  - Docker usage
+  - Docker networking
+  - Kubernetes usage
+  - the role of QA development
+- The user's reverse question: what would the first three months look like if joining successfully.
+- Interviewer answer: the team wants someone who can ramp quickly and independently own work.
+- Interviewer then asked whether the user had confidence to handle that.
+- System feedback on 2026-06-08: declined.
+
+### updated interpretation
+- The live interview bar was less about deep DGX Cloud / NIM / NeMo / BioNeMo product knowledge than the prep hypothesis expected.
+- The practical scorecard likely centered on baseline SDET readiness:
+  - Linux command fluency
+  - Docker and Docker networking
+  - Kubernetes daily operations
+  - basic CS/concurrency knowledge
+  - QA-development identity and ability to work independently
+- The manager signal "尽快上手独当一面" was probably not casual. It likely means the team has limited bandwidth for long onboarding and wants someone already fluent in its day-to-day test-development stack.
+- The user's resume was strong enough to get the interview, but the process probably tested whether the profile was immediately usable as a conventional cloud-native SDET, not whether the user had differentiated AI/GPU research infrastructure experience.
+
+### likely decline reasons
+- Most likely: mismatch between interview scorecard and candidate positioning. The preparation and self-positioning leaned toward AI infrastructure, GPU workload validation, BioNeMo/Evo2, and advanced reliability framing, while the interview emphasized ordinary SDET fundamentals and operational fluency.
+- Possible: the team judged day-one independence risk too high for their immediate need. The direct question about confidence suggests this was an active concern.
+- Possible: the role required stronger commercial QA/test-automation continuity than the user's recent PhD/research-infra profile communicated, even though the user's underlying engineering experience is substantial.
+- Possible: there were misses or hesitations on basic Linux/Docker/Kubernetes questions or the written fundamentals. The exact score is unknown, so do not overfit to one remembered question.
+- Less likely as primary cause: lack of NIM/NeMo/BioNeMo domain knowledge. Those did not appear to be the interview's main surface.
+
+### what this revealed about the role
+- This role is closer to practical SDET execution and cloud-native troubleshooting than to product-strategy or research-adjacent AI infrastructure.
+- "AI-powered QA" in the JD may be a desired direction, but the hiring screen still appears grounded in conventional test-development basics.
+- The strongest future positioning for similar roles should lead with:
+  - Linux/Docker/Kubernetes command fluency
+  - Python test automation
+  - CI/test framework ownership
+  - issue reproduction and bug lifecycle
+  - customer/support style RCA
+  - then use AI/GPU/BioNeMo as differentiation, not the main opening frame
+
+### lesson for future interviews
+- Do not over-index on the prestige or advanced product names in a JD. The first screen may be testing whether the candidate can do the team's most routine work without supervision.
+- If the interviewer asks whether there is confidence to ramp quickly, answer with concrete operating plan:
+  - "Yes. I would first map the existing test framework, CI gates, common failure modes, and product smoke paths; then take ownership of a small module, add regression cases for real bugs, and become reliable on daily triage."
+- Prepare a compact, concrete SDET identity:
+  - "I build tests and tools, reproduce failures, debug Linux/container/K8s issues, and turn fixes into regression protection."
+- Keep the AI/GPU story, but present it as proof of complex workflow validation, not as the center of the role unless the interviewer steers there.
+
+### process read
+- mixed.
+- Positive: the process reached interview and gave useful signal about the team's real bar.
+- Negative: the JD's advanced AI/failure-testing language may have overstated what the interview actually prioritized, or the first screen did not reach those topics.
+- Unknown: whether the rejection came from assessment score, manager concern about ramp-up, compensation/seniority, availability, or overall stack mismatch.
+
+### updated recommendation
+- Close this specific target as declined.
+- Preserve it as a learning artifact for NVIDIA / cloud-native SDET interviews.
+- For future NVIDIA SDET or QA-development roles, rebuild prep around fundamentals first:
+  - Linux command drills
+  - Docker networking and troubleshooting
+  - Kubernetes pod/service/deployment debugging
+  - Python automation and pytest
+  - QA-development role framing
+  - then add GPU/model-serving examples as differentiated evidence.
 
 ## what I want to know
 - whether the Shanghai role belongs to DGX Cloud platform QA, enterprise SWQA, SRE/reliability, or a product-specific validation team
@@ -99,17 +174,15 @@
 - Ask whether the role is measured by shipped test infrastructure, release quality, customer incident reduction, or bug throughput.
 
 ## decision
-- current recommendation: pursue as a high-fit NVIDIA subteam target
-- reason: the JD aligns unusually well with the user's current NVIDIA-tailored resume: cloud-native testing, GPU systems, BioNeMo, H800/A800, model serving, structured logs, regression harnesses, and bug lifecycle work
+- current recommendation: closed - declined 2026-06-08
+- reason: interview evidence suggests the live screen prioritized practical SDET fundamentals, Linux/Docker/Kubernetes fluency, QA-development identity, and immediate independence more than the advanced DGX Cloud / NIM / NeMo / BioNeMo context emphasized in prep
 - what would change my mind:
-  - if the team is mostly manual release QA rather than test infrastructure
-  - if the Shanghai role is peripheral to DGX Cloud core engineering
-  - if "AI-powered QA" is only aspirational and not part of actual work
-  - if the team cannot describe concrete cloud/GPU failure modes they need help testing
+  - if recruiter or manager gives specific feedback contradicting the above read
+  - if the role reopens with clearer framework-development ownership and a stronger fit signal
 - next step:
-  - send the NVIDIA DGX Cloud SDET resume variant as the application artifact
-  - if recruiter replies, ask first about team ownership and daily work split, not compensation
-  - map any interviewer names to DGX Cloud, Run:ai, Base Command, enterprise SWQA, SRE, or NVIDIA cloud software before the call
+  - optionally send a brief recruiter note thanking them and asking whether there is any feedback to calibrate future NVIDIA applications
+  - convert the interview content into a fundamentals drill list for future SDET screens
+  - keep NVIDIA open at company level, but do not treat this specific DGX Cloud SDET requisition as active
 
 ## sources
 - https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-DGX-Cloud-Test-Development-Engineer--SDET_JR2017224

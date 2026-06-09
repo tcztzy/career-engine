@@ -11,7 +11,7 @@
 - Private application, referral, interview, or self-evaluation notes should stay outside this repo.
 
 ## company subtargets
-- [DGX Cloud QA / SDET, JR2017224](nvidia-dgx-cloud-sdet.md) - applied 2026-05-16; HR/recruiting auto-recommended; moved to interview stage 2026-05-26
+- [DGX Cloud QA / SDET, JR2017224](nvidia-dgx-cloud-sdet.md) - applied 2026-05-16; HR/recruiting auto-recommended; interviewed; declined by system 2026-06-08
 - [DGX Cloud Team & Product Deep Dive](nvidia-dgx-cloud-team.md) - comprehensive research on DGX Cloud architecture, strategy, and team context
 
 ## current hypothesis
