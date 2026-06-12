@@ -1,11 +1,11 @@
-# 容芯致远（用户称荣芯致远）
+# 容芯致远
 
 ## basic
 - name: 北京容芯致远科技有限公司
 - type: company / role unknown
 - source: user-provided target + public company research
-- current status: opened 2026-05-29 / explore actively
-- note on name: user wrote “荣芯致远”; public company/site/search signals point to “容芯致远” (`rongxzy.com`). Treat this as the likely intended company unless the actual JD says otherwise.
+- current status: closed 2026-06-12 / declined interview due geography
+- public company/site/search signals point to “容芯致远” (`rongxzy.com`). Treat this as the likely intended company unless the actual JD says otherwise.
 
 ## current hypothesis
 - This is the more interesting of the two targets if the actual岗位 is close to AI infrastructure, GPU system software, inference/model-serving stack, performance tooling, reliability, or AI workstation/server platform work.
@@ -30,16 +30,19 @@
   - 2026 reports from 投资界 and 36氪 say the company completed a several-hundred-million-RMB angel round led by 北京绿色能源和低碳产业基金 and 赛富投资基金, with funds for AGC product iteration, team expansion, market expansion, and AICPU/APU R&D.
   - 36氪 reports that AGC changes the system from CPU-centered to GPU-centered, with GPU/CPU ratio expansion, unified memory/address-space claims, AI BMC monitoring, GPU redundancy/hot-swap concepts, Blue Link optical interconnect, and K/AGC product lines.
   - BOSS public company page shows a small company scale signal (20-99 people) and active hiring, but third-party financing labels should not be over-trusted.
+  - 2026-06-12 user chose not to proceed to interview because the geography/location constraint did not work.
 - interpretation:
   - The company sits much closer to the user’s preferred AI infra / GPU / model-serving field than 长川科技.
   - The strongest resume story would be practical GPU/AI system work: local+cloud model deployment, DeepSeek-R1 671B on 8xA100, Linux/HPC operations, yallm API compatibility, SwarmX agent runtime tooling, and xcc verification/debug discipline.
   - If the role is true system software or platform engineering, the fit is defensible even without classic semiconductor hardware background.
   - If the role is product运营、渠道、售前、FAE, or customer solution delivery, the fit and long-term value drop sharply.
+  - The process closure is not a negative technical signal about the company or role. It is a personal constraint / logistics signal.
 - uncertainty:
   - public technical claims are ambitious; independent customer proof and production reliability evidence are still thin
   - company is very young, so org process, manager quality, and delivery pressure are unknown
   - hardware-system startups often need “do everything” engineers; that can be good for learning but bad if authority is unclear
   - role may require electronics/firmware/driver background if close to BMC, interconnect, or hardware bring-up
+  - remote, hybrid, relocation, and city expectations were not favorable enough to justify spending interview time
 
 ## company model read
 - Likely model: sell AI workstations/servers and acceleration units, bundle model/inference/RAG environments, and build an ecosystem around domestic CPU/GPU compatibility and 信创 procurement.
@@ -61,9 +64,10 @@
 - Ask who writes and maintains deployment tooling, observability, logs, and reproducibility artifacts.
 
 ## decision
-- current recommendation: pursue if the JD is core engineering; otherwise downgrade quickly.
-- reason: the company direction is unusually close to AI infra / GPU compute systems, but the public signal is still early and hype-prone.
+- current recommendation: close for now; revisit only if geography becomes workable.
+- reason: the company direction remains close to AI infra / GPU compute systems, but the location constraint made the interview not worth pursuing at this stage.
 - what would change my mind upward:
+  - role supports remote, flexible hybrid, or a location that fits the user's current constraints
   - role directly owns runtime, model-serving, GPU diagnostics, performance, system validation, or platform tooling
   - manager can describe shipped systems, current bottlenecks, and how engineering time is protected from sales chaos
   - team values Linux/Python/C++ debugging and model deployment experience more than electronics credentials
@@ -72,8 +76,9 @@
   - technical claims are broad but interviewer cannot name concrete failure modes or validation methods
   - no clear owner for platform architecture, tests, observability, or release quality
 - next step:
-  - get the exact JD and map it against GPU/system-software/model-serving vs solution-delivery work.
-  - prepare a resume angle around practical AI compute operations, model-serving compatibility, Linux/GPU debugging, and reproducible validation.
+  - no active interview follow-up.
+  - keep as a watchlist target only if geography/remote terms change.
+  - preserve the resume angle around practical AI compute operations, model-serving compatibility, Linux/GPU debugging, and reproducible validation for similar roles.
 
 ## sources
 - https://www.rongxzy.com/
