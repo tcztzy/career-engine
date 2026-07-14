@@ -1,10 +1,35 @@
+---
+schema: target.v1
+id: didi-ad-simulation-platform
+title: Didi - AD Simulation Platform
+kind: role
+company: Didi Chuxing / 滴滴出行
+team: Autonomous Driving - Simulation Platform
+role: 仿真云平台研发工程师
+source: internal_referral
+stage: closed
+outcome: interview_failed
+decision: closed
+reason_code: interview_failed
+status_updated: 2026-06-17
+last_event_date: 2026-06-17
+last_event: interview
+last_event_note: 面试失败反馈已确认；保留仿真平台、工程动机和领域迁移教训。
+fit_level: medium
+priority: none
+work_surfaces: [simulation_platform, distributed_systems, gpu_infra, backend_platform]
+risk_flags: [motivation_fit, ad_domain_gap, production_backend_depth]
+next_action: preserve_learning
+privacy: public_safe
+---
+
 # Didi (滴滴)
 
 ## basic
 - name: Didi Chuxing / 滴滴出行
 - type: company — team-level (Autonomous Driving — Simulation Platform)
 - source: official job board (internal referral via share link)
-- current status: interview stage — reopened after referral clarification
+- current status: closed 2026-06-17 / interview failed
 - position: 仿真云平台研发工程师 (JR20260423008)
 - HR contact: 陈娟 (alinachen)
 
@@ -70,7 +95,7 @@
 
 ## process signal read
 - date: 2026-05-15
-- stage: 用人部评估 (hiring department evaluation) — rejected pre-interview
+- stage: 用人部评估 (hiring department evaluation) — rejected pre-interview, then reopened through referral clarification, then closed after interview failure
 - stated reason: "暂无合适人选岗位" (no suitable position/candidate match)
 - HR: 陈娟 (alinachen)
 - channel: internal referral — the referrer received a standard rejection notice with CNPS satisfaction survey
@@ -78,6 +103,7 @@
   - Referral follow-up surfaced the real concern: the hiring side worried that a PhD candidate may prefer research over engineering.
   - The concern was not a hard technical mismatch. It was a positioning gap: the resume did not make the user's engineering motivation and engineering delivery evidence explicit enough.
   - After the referral clarified this point, the process moved into interview stage.
+  - Updated 2026-06-17: interview failure is now the confirmed outcome. Keep the earlier reopen signal as process history, not current status.
 - assessment:
   - Rejection happened after 简历评估 (resume screening) → 用人部评估 (hiring team eval), which means the resume made it past the first HR screen but failed at the hiring team's review.
   - This was a resume-positioning wall, not necessarily a capability wall.
@@ -95,14 +121,23 @@
 - The core interview thesis should be: the PhD background adds problem-framing and systems rigor, but the user's current preference is engineering platforms: scheduling, runtime, caching, observability, reproducibility, and reliability.
 - The user should not lead with research identity. Lead with engineering artifacts, tradeoffs, debugging loops, and shipped/usable systems.
 
+## post-interview outcome - 2026-06-17 interview failed
+- result: interview failed.
+- direct evidence:
+  - The user has confirmed that this process did not pass the interview stage.
+- interpretation:
+  - The role remains a useful learning artifact because the work surface was real platform engineering: distributed simulation cloud, multi-tenant scheduling, heterogeneous compute, and inference caching.
+  - The failure should not be recorded as "not technical enough" unless more evidence appears. The already-known risks were motivation fit, AD simulation domain gap, and production backend depth.
+- lesson:
+  - For similar China platform roles, lead with engineering delivery identity before research background.
+  - Translate GPU/model-serving and validation experience into the target domain's concrete workflow before using abstract infrastructure vocabulary.
+
 ## decision
-- current recommendation: pursue actively.
-- reason: the role's actual work surface — distributed simulation cloud, multi-tenant scheduling, heterogeneous compute, inference caching, and high-performance backend — is a credible engineering fit if the user frames the story correctly.
+- current recommendation: closed - interview failed 2026-06-17.
+- reason: the role's actual work surface remains a credible engineering fit, but this process has failed at interview stage. Preserve the target as a learning artifact rather than an active application.
 - next step:
-  - prepare a direct answer to "博士为什么不做科研 / 为什么做工程".
-  - prepare project stories around GPU/model-serving infrastructure, agent/runtime tooling, protocol compatibility, xcc verification, and production-style root-cause debugging.
-  - prepare a system-design discussion for a multi-tenant autonomous-driving offline simulation platform.
-  - prepare questions that test whether the team owns scheduler/framework/cache architecture or mostly executes platform maintenance.
+  - preserve the lesson around engineering motivation and domain translation.
+  - reuse system-design preparation for future simulation platform, scheduler, GPU caching, and backend platform roles.
 
 ## sources
 - (original JD) https://talent.didiglobal.com/neitui/jobDetail?shareCode=f8cc9734bcf84a038becbb2364f1134f&jdId=63407

@@ -1,3 +1,28 @@
+---
+schema: target.v1
+id: alpaca-markets
+title: Alpaca Markets
+kind: company
+company: Alpaca Markets
+team: unknown
+role: unknown
+source: public_research
+stage: research
+outcome: active
+decision: explore
+reason_code: needs_evidence
+status_updated: 2026-06-01
+last_event_date: 2026-06-01
+last_event: target_opened
+last_event_note: API-first brokerage infrastructure is interesting but needs manager, team, and regulatory-process evidence.
+fit_level: medium
+priority: medium
+work_surfaces: [brokerage_infra, api_platform, regulated_fintech]
+risk_flags: [regulatory_process_load, manager_unknown, remote_reality_unknown]
+next_action: gather_manager_and_team_signals
+privacy: public_safe
+---
+
 # Alpaca Markets
 
 ## basic

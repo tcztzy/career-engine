@@ -1,3 +1,28 @@
+---
+schema: target.v1
+id: xai-human-data
+title: xAI
+kind: company
+company: xAI
+team: Human Data / programming tasks
+role: unknown
+source: inbound
+stage: closed
+outcome: org_closed
+decision: closed
+reason_code: org_closed
+status_updated: 2026-05-01
+last_event_date: 2026-05-01
+last_event: org_change
+last_event_note: xAI as an independent company was treated as no longer a live target after SpaceX absorption.
+fit_level: weak
+priority: none
+work_surfaces: [benchmark_tasks, model_evaluation]
+risk_flags: [org_instability, no_sponsorship, role_distance_from_systems]
+next_action: none
+privacy: public_safe
+---
+
 # xAI
 
 ## basic

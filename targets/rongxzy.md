@@ -1,3 +1,28 @@
+---
+schema: target.v1
+id: rongxzy-ai-compute-systems
+title: 容芯致远 - AI Compute Systems
+kind: company
+company: 北京容芯致远科技有限公司
+team: unknown
+role: unknown
+source: user_provided
+stage: closed
+outcome: declined_by_user
+decision: closed
+reason_code: location_mismatch
+status_updated: 2026-06-12
+last_event_date: 2026-06-12
+last_event: user_declined
+last_event_note: User chose not to continue because geography and work-location terms did not fit.
+fit_level: medium
+priority: none
+work_surfaces: [ai_compute_systems, gpu_infra, model_serving, system_software]
+risk_flags: [location_mismatch, customer_delivery, hardware_depth]
+next_action: preserve_learning
+privacy: public_safe
+---
+
 # 容芯致远
 
 ## basic

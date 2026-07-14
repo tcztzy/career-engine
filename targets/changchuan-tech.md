@@ -1,3 +1,28 @@
+---
+schema: target.v1
+id: changchuan-tech
+title: 长川科技
+kind: company
+company: 杭州长川科技股份有限公司 / CCTECH
+team: unknown
+role: unknown
+source: user_provided
+stage: closed
+outcome: interview_failed
+decision: closed
+reason_code: technical_screen_failed
+status_updated: 2026-06-12
+last_event_date: 2026-06-12
+last_event: technical_screen
+last_event_note: Technical screen failed after vocabulary and scorecard mismatch around simulation, PhD value, and test harness language.
+fit_level: weak
+priority: none
+work_surfaces: [semiconductor_equipment, test_automation, validation_frameworks]
+risk_flags: [scorecard_mismatch, hardware_depth, domain_gap]
+next_action: preserve_learning
+privacy: public_safe
+---
+
 # 长川科技
 
 ## basic

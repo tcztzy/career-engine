@@ -1,3 +1,28 @@
+---
+schema: target.v1
+id: nvidia-software-test-development
+title: NVIDIA - Software Test Development Engineer
+kind: role
+company: NVIDIA
+team: Networking / interconnect test development
+role: Software Test Development Engineer
+source: official_job_board
+stage: applied
+outcome: active
+decision: pursue
+reason_code: needs_evidence
+status_updated: 2026-05-16
+last_event_date: 2026-05-16
+last_event: applied
+last_event_note: China Remote test-development role remains active but weaker than AI infrastructure targets.
+fit_level: medium
+priority: medium
+work_surfaces: [test_automation, linux_debugging, hardware_validation, distributed_systems]
+risk_flags: [hardware_depth, lab_dependency, role_distance_from_ai_infra]
+next_action: clarify_software_vs_hardware_split
+privacy: public_safe
+---
+
 # NVIDIA
 
 ## basic

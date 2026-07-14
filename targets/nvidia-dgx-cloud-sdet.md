@@ -1,3 +1,28 @@
+---
+schema: target.v1
+id: nvidia-dgx-cloud-sdet
+title: NVIDIA - DGX Cloud QA / SDET
+kind: role
+company: NVIDIA
+team: DGX Cloud QA / SDET
+role: Senior DGX Cloud Test Development Engineer, SDET
+source: recruiter
+stage: closed
+outcome: interview_failed
+decision: closed
+reason_code: interview_failed
+status_updated: 2026-06-08
+last_event_date: 2026-06-08
+last_event: system_decline
+last_event_note: Declined after interview; screen emphasized practical Linux, Docker, Kubernetes, and SDET fundamentals.
+fit_level: medium
+priority: none
+work_surfaces: [sdet, gpu_infra, kubernetes, test_automation, cloud_native]
+risk_flags: [scorecard_mismatch, day_one_independence, fundamentals_gap]
+next_action: preserve_learning
+privacy: public_safe
+---
+
 # NVIDIA - DGX Cloud QA / SDET
 
 ## basic
