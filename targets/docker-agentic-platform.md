@@ -7,20 +7,20 @@ company: Docker
 team: Agentic Platform / Engineering
 role: Staff Software Engineer, Agentic Platform
 source: official_job_board
-stage: applied
-outcome: active
-decision: monitor
-reason_code: submitted_but_unfriendly_application_channel
-status_updated: 2026-07-13
-last_event_date: 2026-07-13
-last_event: application_submitted_after_spam_flag
-last_event_note: Application ultimately submitted successfully, but Ashby/Docker first flagged the submission as possible spam through Google's reCAPTCHA flow; user has a negative impression of the application channel.
+stage: closed
+outcome: rejected
+decision: preserve_learning
+reason_code: location_mismatch
+status_updated: 2026-07-14
+last_event_date: 2026-07-14
+last_event: rejection_received_location_mismatch
+last_event_note: Docker Recruiting said the application could not proceed because the candidate is based in an area where Docker is not currently hiring for this role. This is a location-policy rejection, not a technical-screen or resume-quality conclusion.
 fit_level: strong
-priority: medium
+priority: none
 work_surfaces: [agent_runtime, cloud_infra, sre, distributed_systems, developer_tooling, visa_sponsorship]
-risk_flags: [staff_seniority_bar, seattle_preference, us_work_authorization, formal_sre_title_gap, terraform_helm_gap, go_production_depth_gap, recaptcha_spam_flag, unfriendly_application_channel]
+risk_flags: [staff_seniority_bar, seattle_preference, us_work_authorization, formal_sre_title_gap, terraform_helm_gap, go_production_depth_gap, recaptcha_spam_flag, unfriendly_application_channel, location_mismatch]
 locations: [seattle_us, us_remote]
-next_action: wait_for_response_no_extra_effort_without_recruiter_signal
+next_action: preserve_as_location_calibration_no_reapply
 privacy: public_safe
 ---
 
@@ -30,7 +30,7 @@ privacy: public_safe
 
 Strong technical wedge, but this is not a YC-style agent startup role. Docker's screen is likely Staff platform engineering first, agent-runtime product second: service ownership, SLOs, on-call habits, cloud infrastructure, distributed execution state, Docker/Kubernetes fluency, and mature failure diagnosis.
 
-As of 2026-07-13, the application ultimately submitted successfully, but the application channel itself is a negative signal: the Docker/Ashby submission was first flagged as possible spam by Google's reCAPTCHA flow. Treat this as hiring-process friction and candidate-experience risk, not as evidence that the resume or JD match failed.
+The application ultimately submitted successfully on 2026-07-13, but Docker rejected it on 2026-07-14 because the candidate's current area is not one where Docker is hiring for this role. The technical match remains meaningful, but this process is closed for a location-policy reason. The earlier Docker/Ashby spam flag remains a separate negative candidate-experience signal.
 
 ## public job signals
 
@@ -67,8 +67,9 @@ Reason: `resume-yc-agent-runtime` is directionally close for Browser Use / Sim /
 
 - 2026-07-13: application submission was initially blocked with: "Your application submission was flagged as possible spam. If you believe this was a mistake, please submit your application again."
 - 2026-07-13: application later submitted successfully.
+- 2026-07-14: Docker Recruiting replied that the application could not proceed because the candidate is based in an area where Docker is not currently hiring for this role.
 - The help text attributed possible false positives to VPN/proxy use, ad blockers or privacy extensions, shared/public networks, unusual browser settings, disabled JavaScript, stale cache/cookies, or reCAPTCHA risk scoring.
-- Interpretation: unfriendly application-channel signal. Do not count this as a rejection or technical screen failure, but record the negative candidate-experience signal and avoid extra effort unless Docker responds or a recruiter/referral path appears.
+- Interpretation: close as a location-policy rejection. Do not count this as a technical screen failure or evidence that the resume/JD match was poor. Preserve the Docker process as a calibration case: US roles can advertise sponsorship while still restricting the eligible hiring geography.
 
 ## risks
 
@@ -79,4 +80,4 @@ Reason: `resume-yc-agent-runtime` is directionally close for Browser Use / Sim /
 
 ## next action
 
-Wait for response. Do not spend more time on Docker unless they respond, or unless a recruiter/referral route appears.
+Do not reapply to this role. Revisit Docker only if a future posting explicitly lists China or a recruiter confirms a relocation path from Nanjing for that specific role.
