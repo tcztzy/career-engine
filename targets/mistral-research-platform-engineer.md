@@ -11,15 +11,15 @@ stage: applied
 outcome: active
 decision: pursue
 reason_code: fit_strong
-status_updated: 2026-07-07
-last_event_date: 2026-07-07
+status_updated: 2026-07-17
+last_event_date: 2026-07-03
 last_event: applied
-last_event_note: User reported the Lever application was submitted on 2026-07-07.
+last_event_note: Lever confirmation email received on 2026-07-03 for the Research Platform Engineer application; no later status email was found through 2026-07-17.
 fit_level: strong
 priority: high
 work_surfaces: [research_platform, research_ci, gpu_infra, developer_tooling, observability, visa_sponsorship]
 risk_flags: [relocation_required, visa_path_unknown, bazel_gap, formal_sre_title_gap, production_scale_gap]
-next_action: wait_for_confirmation_or_recruiter_then_verify_paris_visa_path_and_research_platform_scorecard
+next_action: wait_for_recruiter_then_verify_paris_visa_path_and_research_platform_scorecard
 privacy: public_safe
 ---
 
@@ -33,7 +33,7 @@ The main risk is not topic mismatch. It is whether Mistral's first screen expect
 
 ## application record
 
-- submitted: 2026-07-07, user-reported after Lever form submission
+- submitted: 2026-07-03, confirmed by the Mistral AI Lever receipt email
 - job URL: https://jobs.lever.co/mistral/18be2b70-c05d-48e4-82ac-e5cb462c96c0
 - role: Research Platform Engineer
 - company/team: Mistral AI, Research Platform / Research Engineering
@@ -42,6 +42,12 @@ The main risk is not topic mismatch. It is whether Mistral's first screen expect
   - `/Users/tcztzy/GitHub/resume/resume-mistral-research-platform.typ`
   - `/Users/tcztzy/GitHub/resume/resume-mistral-research-platform.pdf`
 - positioning used: research platform infrastructure, research CI, GPU evaluation infrastructure, technical documentation, researcher-facing automation, and inspectable failures
+
+## mailbox status audit - 2026-07-17
+
+- Gmail contains the Mistral AI Lever receipt dated 2026-07-03 for `Research Platform Engineer`.
+- No recruiter contact, interview invitation, rejection, or other later status email for this role was found through 2026-07-17.
+- Keep the application active; the confirmation question is resolved, while visa and relocation feasibility still need a recruiter signal.
 
 ## what I want to know
 
@@ -69,7 +75,7 @@ The main risk is not topic mismatch. It is whether Mistral's first screen expect
 ### uncertainty
 
 - Actual visa / relocation feasibility from mainland China is not confirmed by a recruiter.
-- No independent confirmation email is recorded in this note; application status is based on the user's report that submission was completed.
+- Lever independently confirmed receipt on 2026-07-03; no later status email was found in the 2026-07-17 audit.
 - The role may screen for deeper formal SRE, DevOps, Bazel, or on-call production ownership than the resume can show.
 
 ## workplace read
@@ -111,7 +117,7 @@ Weaker fit if the first screen requires:
 ## decision
 
 - current recommendation: pursue actively.
-- next step: wait for Lever confirmation or recruiter response.
+- next step: wait for recruiter response.
 - if contacted: first verify visa/relocation path, then probe whether the loop values research-platform execution over formal SRE title history.
 - if rejected: preserve this as a calibration case for whether European AI labs screen research-infra evidence from a PhD setting as credible platform-engineering experience.
 

@@ -7,19 +7,19 @@ company: NVIDIA
 team: Networking / interconnect test development
 role: Software Test Development Engineer
 source: official_job_board
-stage: applied
-outcome: active
-decision: pursue
-reason_code: needs_evidence
-status_updated: 2026-05-16
-last_event_date: 2026-05-16
-last_event: applied
-last_event_note: China Remote test-development role remains active but weaker than AI infrastructure targets.
+stage: screening
+outcome: no_response
+decision: closed
+reason_code: screening_stalled
+status_updated: 2026-07-17
+last_event_date: 2026-07-17
+last_event: screening_stalled
+last_event_note: Gmail audit found only the 2026-05-13 application confirmation for JR1994195 and no later recruiter, interview, rejection, or other status email through 2026-07-17.
 fit_level: medium
-priority: medium
+priority: none
 work_surfaces: [test_automation, linux_debugging, hardware_validation, distributed_systems]
-risk_flags: [hardware_depth, lab_dependency, role_distance_from_ai_infra]
-next_action: clarify_software_vs_hardware_split
+risk_flags: [hardware_depth, lab_dependency, role_distance_from_ai_infra, stale_posting]
+next_action: preserve_as_no_response_and_revisit_only_with_new_posting_or_recruiter_signal
 privacy: public_safe
 ---
 
@@ -29,18 +29,26 @@ privacy: public_safe
 - name: NVIDIA
 - type: company - role-level (Software Test Development Engineer, JR1994195 / job 893380869460)
 - source: official NVIDIA careers page and Workday posting
-- current status: applied / pursue cautiously
+- application confirmed: 2026-05-13 by NVIDIA Workday email
+- current status: closed / no response / screening stalled as of 2026-07-17
+
+## mailbox status audit - 2026-07-17
+- Gmail contains the Workday confirmation for `JR1994195 Software Test Development Engineer` dated 2026-05-13.
+- No later recruiter contact, interview invitation, rejection, or other status email for `JR1994195` was found through 2026-07-17.
+- After 65 days without a status event, treat this as screening-stalled/no-response rather than a confirmed rejection.
+- This status is role-specific. Separate NVIDIA emails closed `JR2015720` on 2026-06-01 and `JR2017224` on 2026-06-08; neither changes the evidence for `JR1994195`.
 
 ## note on scope
-- This repo keeps only public-safe company research.
-- Private application, referral, interview, or self-evaluation notes should stay outside this repo.
+- This user-workspace note keeps role research plus the minimum application-status facts needed to distinguish NVIDIA requisitions.
+- Do not copy private correspondence or detailed self-evaluation beyond what is necessary to record the process outcome accurately.
 
 ## company subtargets
+- [Developer Technology Engineer - AI, JR2015720](nvidia-developer-technology-engineer-ai.md) - applied 2026-05-15; declined by NVIDIA Workday email 2026-06-01 before any recorded interview
 - [DGX Cloud QA / SDET, JR2017224](nvidia-dgx-cloud-sdet.md) - applied 2026-05-16; HR/recruiting auto-recommended; interviewed; declined by system 2026-06-08
 - [DGX Cloud Team & Product Deep Dive](nvidia-dgx-cloud-team.md) - comprehensive research on DGX Cloud architecture, strategy, and team context
 
 ## current hypothesis
-- This is a more practical NVIDIA application than the previous US-based AI Agent Runtime role because it is listed for China Remote and asks for 3+ years rather than L5/L6 12+ years.
+- This was a more practical NVIDIA application than the previous US-based AI Agent Runtime role because it was listed for China Remote and asked for 3+ years rather than L5/L6 12+ years.
 - It is also a less exact technical match. The role is test development for NVIDIA networking and interconnect products, not AI agent runtime or LLM infrastructure.
 - The user's strongest fit is software-side test automation, Linux/Python/C++ debugging, distributed-system validation, cloud/local infrastructure, and root-cause analysis. The weaker fit is hardware validation, electrical test equipment, embedded firmware, and production test deployment.
 
@@ -108,8 +116,8 @@ privacy: public_safe
 - Ask whether there is room to build reusable test infrastructure or whether the role is mostly release execution.
 
 ## decision
-- current recommendation: apply, but do not treat this as the highest-fit NVIDIA role
-- reason: it is more realistic geographically and seniority-wise, and the software automation side is defensible; the hardware validation side is the main mismatch
+- current recommendation: close as no-response; do not keep it in the active application queue
+- reason: NVIDIA confirmed receipt on 2026-05-13 but sent no later status email through 2026-07-17; the posting was already unusually old, and the hardware-validation mismatch made indefinite follow-up low-value
 - what would change my mind:
   - if the team says the role is mostly Python/C++/Linux test tooling for distributed/networked systems
   - if lab equipment and embedded firmware are nice-to-have rather than day-one requirements
@@ -119,8 +127,9 @@ privacy: public_safe
   - if physical lab presence is frequent despite "China Remote"
   - if they expect deep oscilloscope/signal-integrity/embedded experience as a hard requirement
 - next step:
-  - use a test-development-focused resume variant, not the AI-agent-runtime resume unchanged
-  - prepare examples around xcc verification, yallm compatibility tests, Azure support root-cause diagnosis, and hybrid local/cloud GPU infrastructure operations
+  - preserve this as no-response calibration rather than inferring a rejection reason
+  - revisit only if NVIDIA publishes a new software-heavy test-infrastructure role or a recruiter contacts the user directly
+  - for a future similar role, use a test-development-focused resume and prepare examples around xcc verification, yallm compatibility tests, Azure support root-cause diagnosis, and hybrid local/cloud GPU infrastructure operations
 
 ## sources
 - https://jobs.nvidia.com/careers/job/893380869460

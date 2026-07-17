@@ -9,7 +9,7 @@ Urgency is inferred from role source, company stage, and likely rolling hiring b
 ## Sorting rule
 
 - `priority_score_100` weights fit most heavily, then urgency, then estimated first-screen chance.
-- Existing process state can override score: n8n is marked skip because it was rejected on 2026-07-07; Mistral FDE is marked same-company pending because a different Mistral role was already submitted on 2026-07-07.
+- Existing process state can override score: n8n is marked skip because it was rejected on 2026-07-07; Mistral FDE is marked same-company pending because a different Mistral role was already submitted and confirmed by Lever email on 2026-07-03.
 - US frontier-lab roles can have high fit and low success at the same time; those are marked referral/recruiter-first rather than cold-apply-first.
 - India-only or unclear-location roles are not allowed to outrank stronger US/EU/Japan relocation routes without recruiter confirmation.
 

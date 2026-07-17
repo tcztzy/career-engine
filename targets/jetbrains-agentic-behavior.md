@@ -11,15 +11,15 @@ stage: applied
 outcome: active
 decision: pursue
 reason_code: fit_strong
-status_updated: 2026-07-07
+status_updated: 2026-07-17
 last_event_date: 2026-07-07
 last_event: applied
-last_event_note: User reported the Greenhouse application was submitted on 2026-07-07.
+last_event_note: JetBrains confirmed receipt by email on 2026-07-07; no later status email was found through 2026-07-17.
 fit_level: strong
 priority: high
 work_surfaces: [coding_agent_eval, agent_runtime, trace_replay, verifier_harness, developer_tooling, kotlin_ai]
 risk_flags: [visa_unknown, relocation_required, kotlin_gradle_gap, production_scale_gap]
-next_action: wait_for_confirmation_or_recruiter_then_verify_relocation_and_visa_path
+next_action: wait_for_recruiter_then_verify_relocation_and_visa_path
 privacy: public_safe
 ---
 
@@ -33,7 +33,7 @@ The main gap is not the work surface. It is whether JetBrains accepts strong age
 
 ## application record
 
-- submitted: 2026-07-07, user-reported after Greenhouse form submission
+- submitted: 2026-07-07, confirmed by JetBrains receipt email
 - job URL: https://job-boards.eu.greenhouse.io/jetbrains/jobs/4830689101
 - role: Senior Research Engineer (Agentic Behavior)
 - company/team: JetBrains, Kotlin AI Value Stream
@@ -44,6 +44,12 @@ The main gap is not the work surface. It is whether JetBrains accepts strong age
 - selected location: Amsterdam, Netherlands
 - source answer: JetBrains' website
 - GDPR future-opportunity retention: left unchecked during prepared application flow
+
+## mailbox status audit - 2026-07-17
+
+- Gmail contains the JetBrains receipt dated 2026-07-07 for `Senior Research Engineer (Agentic Behavior)`.
+- No recruiter contact, interview invitation, rejection, or other later status email for this role was found through 2026-07-17.
+- Keep the application active; the confirmation question is resolved, while relocation and visa support still need a recruiter signal.
 
 ## what I want to know
 
@@ -71,7 +77,7 @@ The main gap is not the work surface. It is whether JetBrains accepts strong age
 
 ### uncertainty
 
-- No independent success-page text is recorded in this note; the application status is based on the user's report that submission was completed.
+- JetBrains independently confirmed receipt by email on 2026-07-07; no later status email was found in the 2026-07-17 audit.
 - Actual sponsorship/relocation policy for this specific role is not yet confirmed.
 - The interview loop may still screen heavily for Kotlin, Gradle, IntelliJ Platform, or JVM ecosystem depth.
 
@@ -113,7 +119,7 @@ Weaker fit if the first screen requires:
 ## decision
 
 - current recommendation: pursue actively.
-- next step: wait for Greenhouse/JetBrains confirmation or recruiter response.
+- next step: wait for recruiter response.
 - if contacted: first verify relocation/visa support and whether the loop covers adjacent AI for Code roles.
 - if rejected: preserve this as a calibration case for whether European developer-tooling companies screen for public agent/eval infrastructure evidence or require direct Kotlin/JVM production background.
 
