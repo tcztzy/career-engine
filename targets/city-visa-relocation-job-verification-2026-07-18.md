@@ -3,7 +3,7 @@ schema: job_market_scan.v1
 id: city-visa-relocation-job-verification-2026-07-18
 title: Live English visa and relocation role verification
 kind: job_market_scan
-status_updated: 2026-07-19
+status_updated: 2026-07-22
 privacy: private
 supersedes: city-visa-relocation-job-research-2026-07-18
 ---
@@ -12,7 +12,7 @@ supersedes: city-visa-relocation-job-research-2026-07-18
 
 ## 结论
 
-截至 2026-07-19，按“公司集团唯一、官方页面仍开放、明确提供签证/工签/移民支持、英语可工作且不要求第二语言、未命中已知冷冻期”复核后，当前共保留 **62 个**仍开放或本轮已投后冻结的岗位；IO Interactive、Spherecast、Notify 与 Cardboard 的索引岗位均在官网刷新时确认关闭：
+截至 2026-07-22，按“公司集团唯一、官方页面仍开放、明确提供签证/工签/移民支持、英语可工作且不要求第二语言、未命中已知冷冻期”复核后，当前共保留 **61 个**仍开放或本轮已投后冻结的岗位；IO Interactive、Spherecast、Notify 与 Cardboard 的索引岗位均在官网刷新时确认关闭，Zag/Antigen 因官方邮箱无法投递且用户决定停止申请而移出：
 
 | 地区 | 用户最低要求 | 硬复核通过 | 缺口 |
 | --- | ---: | ---: | ---: |
@@ -22,8 +22,8 @@ supersedes: city-visa-relocation-job-research-2026-07-18
 | 柏林 | 10 | 6 | 4 |
 | 慕尼黑 | 10 | 3 | 7 |
 | 哥本哈根 | 10 | 2 | 8 |
-| 美国 | 20 | 34 | 0 |
-| **合计** | **80** | **62** | **32（按城市分别计算）** |
+| 美国 | 20 | 33 | 0 |
+| **合计** | **80** | **61** | **32（按城市分别计算）** |
 
 五个欧洲城市未达到最低数，不是停止搜索，而是搜索后的真实结果。职位已关闭、只在聚合页出现、只问“是否需要 sponsorship”但没有承诺、只提供搬家费却要求现有工作权、或要求法语/德语/丹麦语的岗位均不计数。
 
@@ -139,7 +139,7 @@ Everllence 与 Shape 的签证信息仍来自二手页面；Veo/H1 只询问工�
 | 25 | [Midpage — Senior Software Engineer](https://jobs.ashbyhq.com/midpage/bbfa2f36-fcb8-4779-9ca6-54f0a0181091) | New York City | `role`：明确 `Visa sponsorship available`；不提供 relocation | 当前仅有的工程岗位；法律数据管道、爬虫可靠性、核心工具优化/评测、API/MCP/WebSocket 与 Python/SQL 直接匹配；岗位未写硬性年限，简历如实披露三年商业经验与 2020 年以来持续开源/研究工程；已于 2026-07-19 成功投递；冻结至 2027-01-19 |
 | 26 | [Reflection — Member of Technical Staff - Evaluations](https://jobs.ashbyhq.com/reflectionai/075f746b-df26-4738-a44a-82e6d1d615dc) | London / San Francisco / New York | `role`：明确 sponsors visas，并在适用时支持长期移民路径 | 61 个现岗中最匹配；模型行为度量、可靠性/方差、agentic tasks、偏好评测、实验设计与 feedback loops 对应 SwarmX、Evo2/BioNeMo、Elwood 和 miniprot-rs；已于 2026-07-19 选择 London 成功投递，邮件 `19f779a0695d5373` 确认收件；冻结至 2027-01-19 |
 | 27 | [CTGT — Machine Learning Engineer: LLM Interpretability & Systems](https://jobs.ashbyhq.com/ctgt/c6916802-4158-4f24-b4b1-ac978157b6d9) | San Francisco | 当前精确 CTGT/YC 路线标记 `Will sponsor`；雇主表单直接询问 sponsorship 需求 | 四个现岗中最匹配；Evo2 1B 微调、检查点转换、冻结对照、PyTorch 数值验证与模型评测闭环可直接举证；已于 2026-07-19 成功投递，邮件 `19f77fca973316f0` 确认收件；冻结至 2027-01-19 |
-| 28 | [Zag（YC 仍列旧名 Antigen）— Infrastructure Engineer](https://www.ycombinator.com/companies/antigen/jobs/CdCtlRy-infrastructure-engineer) | San Francisco | 当前精确 YC 岗位明确 `Will sponsor`；官网公开创始人直投邮箱 | 当前集团唯一岗位；Apple Container、AI coding-agent sessions、stream/replay、进程/文件系统/网络证据与 Elwood/SwarmX 直接重合；已于 2026-07-19 通过 `founders@zag.dev` 成功发出，Gmail `SENT` `19f7802d9fea8fdd` 核验；冻结 Zag/Antigen 集团至 2027-01-19 |
+| 28 | [Zag（YC 仍列旧名 Antigen）— Infrastructure Engineer](https://www.ycombinator.com/companies/antigen/jobs/CdCtlRy-infrastructure-engineer) | San Francisco | 当前精确 YC 岗位明确 `Will sponsor`；官网公开的 `founders@zag.dev` 无法接收邮件 | 2026-07-19 邮件虽进入 Gmail `SENT`，但在两次延迟后于 2026-07-22 永久失败（`19f87e586066971d`）；SMTP 连接超时且域名无 MX。没有成功投递或雇主拒绝；用户决定停止申请整个 Zag/Antigen 集团 |
 | 29 | [Clera — Founding Software Engineer](https://jobs.ashbyhq.com/clera/a4a3f45b-6227-491f-af9b-4f18f77878cc/) | San Francisco | `role`：明确 `Visa sponsorship available` | 当前签证友好岗位中唯一把供应链经验列为加分项而非硬要求；TypeScript/React/Node、AWS/PostgreSQL、LLM agents、重试/队列和可观测性与现有证据直接匹配；已于 2026-07-19 成功投递，邮件 `19f7817d83beac17` 确认；冻结至 2027-01-19 |
 | 30 | [Tacit — Full-Stack Software Engineer](https://jobs.ashbyhq.com/tacit/64952cfd-e9f4-412a-a60f-a0d3421fdb75) | San Francisco | `role`：明确 `Visa sponsorship` | 17 个现岗中唯一非实习、通用软件路线；内部产品/演示/数据采集、实验 instrumentation、可靠执行与 metadata、实时推理演示、Python 服务和 TypeScript/React 界面与现有证据直接匹配；已于 2026-07-19 成功投递，邮件 `19f786f1e1c9fc04` 确认；冻结至 2027-01-19 |
 | 31 | [Poly — Platform Engineer — Infra / Reliability Specialist](https://www.ycombinator.com/companies/poly/jobs/nHMeghI-platform-engineer-infra-reliability-specialist) | San Francisco | 当前精确 YC 岗位明确 `Will sponsor` | 六个现岗中 Rust、云服务维护、CI/安全、状态/缓存、容错和开发自动化与现有证据最直接；YC 无可见回执后通过官网 `support@poly.app` 发送同一岗位材料，Gmail `SENT` `19f78bb981ba3e0b` 核验；冻结至 2027-01-19 |

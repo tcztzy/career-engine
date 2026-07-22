@@ -3,7 +3,7 @@ schema: job_market_scan.v1
 id: city-visa-relocation-job-research-2026-07-18
 title: London, Paris, Amsterdam, Berlin, Munich, Copenhagen and US visa/relocation job research
 kind: job_market_scan
-status_updated: 2026-07-19
+status_updated: 2026-07-22
 privacy: private
 ---
 
@@ -156,7 +156,7 @@ privacy: private
 | 18 | [AnswerThis — AI Agent Orchestration Engineer](https://www.workatastartup.com/jobs/87988) | New York | 4.5 | A | YC Will sponsor；agent orchestration 贴合 |
 | 19 | [DeepAware AI — AI/ML Engineer](https://www.workatastartup.com/jobs/79913) | San Francisco | 4.4 | A | YC Will sponsor；需确认岗位仍为当前招聘优先级 |
 | 20 | [David AI — Product Engineer](https://www.ycombinator.com/companies/david-ai/jobs/nBFCaze-product-engineer) | San Francisco | 4.8 | 渠道阻塞 / 未投递 | 当前九个岗位中最匹配；精确岗位明确 `Will sponsor`、AI/ML 或音频经验不作硬要求，英语且无第二语言；Iqbal（Babel Audio）拒绝 support inbox 后，已确认的 YC `Send` 又触发每周最多 5 次投递限制，岗位仍显示 `Apply`、Inbox 无会话，因此不算成功投递、不冻结公司，等待 YC 配额重置或有效替代渠道 |
-| 21 | [Zag（YC 仍列旧名 Antigen）— Infrastructure Engineer](https://www.ycombinator.com/companies/antigen/jobs/CdCtlRy-infrastructure-engineer) | San Francisco | 4.8 | submitted / frozen | 当前精确岗位明确 `Will sponsor`；Apple Container、coding-agent session lifecycle、stream/replay 与 Elwood/SwarmX 高度直接匹配；已于 2026-07-19 通过官网创始人邮箱投递，Gmail `SENT` `19f7802d9fea8fdd` 核验；冻结至 2027-01-19 |
+| 21 | [Zag（YC 仍列旧名 Antigen）— Infrastructure Engineer](https://www.ycombinator.com/companies/antigen/jobs/CdCtlRy-infrastructure-engineer) | San Francisco | 4.8 | closed / user declined | 2026-07-19 邮件进入 Gmail `SENT`，但两次延迟后于 2026-07-22 永久失败（`19f87e586066971d`）；SMTP 连接超时且域名无 MX，因此不算成功投递。用户决定停止申请整个 Zag/Antigen 集团 |
 | 22 | [Hinoki Security — Software Engineer (Agent Infra)](https://jobs.ashbyhq.com/hinoki/eaa462b6-2e1a-433e-8bef-182c03a67918) | San Francisco | 4.9 | submitted / frozen | 当前精确岗位提供 relocation assistance，并明确在可能情况下提供 visa sponsorship；研究代理编排、provenance、验证和分布式故障处理与 Elwood/SwarmX 直接匹配；已于 2026-07-19 成功投递，邮件 `19f780c5a7aaa72c` 确认；冻结至 2027-01-19 |
 | 23 | [Clera — Founding Software Engineer](https://jobs.ashbyhq.com/clera/a4a3f45b-6227-491f-af9b-4f18f77878cc/) | San Francisco | 4.8 | submitted / frozen | 当前精确岗位明确 `Visa sponsorship available`；供应链经验仅为加分项，TypeScript/React/Node、AWS/PostgreSQL、LLM agents、重试/队列和可观测性直接匹配；已于 2026-07-19 成功投递，邮件 `19f7817d83beac17` 确认；冻结至 2027-01-19 |
 | 24 | [Faction — Member of Technical Staff (Applied AI)](https://jobs.ashbyhq.com/faction/3451cb7e-5e34-4e09-aca2-17f5ee878cc0) | New York City | 4.7 | submitted / frozen | 当前精确岗位明确 visa sponsorship，并表示会尽全力协助候选人来到 NYC；自主 agent、tool calling、集成与可靠性匹配；已于 2026-07-19 成功投递，邮件 `19f78244eb16a988` 确认；冻结至 2027-01-19；9-9-6 为明确文化红旗 |
