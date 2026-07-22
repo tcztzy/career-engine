@@ -7,20 +7,20 @@ company: Resolve AI
 team: Engineering
 role: Staff+ Software Engineer - Backend
 source: official_ashby
-stage: applied
-outcome: active
-decision: pursue
-reason_code: fit_good_sre_simulation_agent_eval_backend
-status_updated: 2026-07-13
-last_event_date: 2026-07-13
-last_event: application_submitted
-last_event_note: Submitted through Ashby with Resolve-specific backend/SRE simulation resume; page returned success message, "Your application was successfully submitted. We'll contact you if there are next steps."
+stage: closed
+outcome: rejected
+decision: preserve_learning
+reason_code: screening_rejection
+status_updated: 2026-07-15
+last_event_date: 2026-07-15
+last_event: rejection_received
+last_event_note: Rejection received by email at 2026-07-15 00:06 CST after application review; Resolve AI said it was moving forward with candidates whose experience more closely matched its current needs. No specific gap or interview feedback was provided.
 fit_level: good
-priority: high
+priority: none
 work_surfaces: [agent_eval, sre_simulation, backend_services, observability, cloud_platform, kubernetes, visa_sponsorship]
-risk_flags: [onsite_san_francisco_or_new_york, us_work_authorization, staff_plus_seniority, direct_oncall_sre_gap, visa_sponsorship_required]
+risk_flags: [onsite_san_francisco_or_new_york, us_work_authorization, staff_plus_seniority, direct_oncall_sre_gap, visa_sponsorship_required, competitive_candidate_pool]
 locations: [san_francisco_us, new_york_us]
-next_action: wait_for_response
+next_action: preserve_as_screening_calibration
 privacy: private_strategy
 ---
 
@@ -28,9 +28,9 @@ privacy: private_strategy
 
 ## current hypothesis
 
-High-upside but selective Staff+ backend target. This is one of the cleaner non-YC matches because the role is not generic backend: it asks for realistic SRE simulation environments where AI agents can be trained/evaluated on debugging, incident response, infrastructure changes, scoring, reliability, and distributed execution.
+Rejected at application review on 2026-07-15, before any interview. The email was a generic competitive-pool rejection: Resolve AI said it was moving ahead with candidates whose experience more closely matched its current needs, but gave no specific gap or evaluation feedback.
 
-The main risk is seniority and production SRE depth: they ideally want Staff-level ownership, high-concurrency production services, AWS/Kubernetes, databases/messaging, and bonus SRE/on-call or observability internals. The application is still worth making because the user's strongest evidence maps to agent execution traces, reproducible failure paths, validation harnesses, cloud/GPU troubleshooting, and earlier Azure production support.
+The technical match remains useful calibration because the role was unusually close to the user's agent-evaluation, failure-reproduction, observability, and backend-infrastructure evidence. Staff+ seniority, direct production SRE/on-call depth, and U.S. hiring constraints were known risks, but the rejection does not establish which factor drove the decision.
 
 ## public job signals
 
@@ -70,7 +70,19 @@ The main risk is seniority and production SRE depth: they ideally want Staff-lev
 - form answers: onsite accommodation `Yes`; legally authorized to work in the United States `No`; requires visa sponsorship `Yes`.
 - required written response: framed Resolve AI fit around SRE simulation, observability lineage, agent-runtime/evaluation work, traceability, failure reproduction, high-concurrency backend APIs, and scoring loops.
 - confirmation observed: `Your application was successfully submitted. We'll contact you if there are next steps.`
+- 2026-07-15 00:06 CST: rejection received by email; Resolve AI thanked the user for applying, described the application pool as strong, and said it was proceeding with candidates whose experience more closely matched current needs.
+
+## outcome record
+
+- Close as an application-review / competitive-screen rejection, not an interview failure.
+- The email contains no role-specific criticism, so do not infer that agent evaluation, SRE simulation, observability, or backend systems were individually judged weak.
+- Plausible first-screen risks remain Staff+ ownership depth, direct high-concurrency production service ownership, explicit SRE/on-call experience, and the practical U.S. relocation/sponsorship path. These are hypotheses, not confirmed rejection reasons.
+- Preserve the role as positioning calibration: future applications to similar teams should make production ownership and realistic incident-environment work legible on the first page, while separating direct experience from adjacent validation and support evidence.
 
 ## application angle
 
 Lead with backend infrastructure for realistic agent evaluation: "I build systems that make execution state, tool boundaries, failures, traces, and scoring loops inspectable enough for agents and humans to debug production-like scenarios."
+
+## next action
+
+No active follow-up. Revisit Resolve AI only for a materially better-leveled role or through a warm route that can validate fit and sponsorship before applying.

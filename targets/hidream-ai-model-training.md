@@ -7,19 +7,19 @@ company: Beijing Zhixiang Future Technology / 北京智象未来科技有限公�
 team: Visual multimodal foundation model / training platform
 role: 模型训练岗
 source: public_research
-stage: research
-outcome: active
-decision: explore
-reason_code: needs_evidence
-status_updated: 2026-07-07
-last_event_date: 2026-07-07
-last_event: target_opened
-last_event_note: User corrected target from Didi to Beijing Zhixiang Future; public company background researched.
+stage: interview
+outcome: blocked
+decision: pause
+reason_code: degree_completion_requirement
+status_updated: 2026-07-18
+last_event_date: 2026-07-18
+last_event: interview
+last_event_note: Three interview rounds completed; the company will only offer an internship until both the doctoral graduation and degree certificates are issued.
 fit_level: medium
 priority: medium
 work_surfaces: [multimodal_model_training, gpu_infra, data_pipeline, eval_platform, model_serving]
-risk_flags: [role_scope_unknown, location_unknown, startup_pressure, algorithm_depth]
-next_action: verify_actual_jd_training_stack_location_and_team_scope
+risk_flags: [role_scope_unknown, location_unknown, startup_pressure, algorithm_depth, degree_completion_requirement, internship_only]
+next_action: decide_whether_internship_terms_are_worth_continuing
 privacy: public_safe
 ---
 
@@ -31,15 +31,30 @@ privacy: public_safe
 - type: company - role target
 - target role: 模型训练岗, exact JD not yet captured
 - source: user corrected target from Didi to 北京智象未来科技有限公司
-- current status: research / active 2026-07-07
+- current status: interview / full-time path blocked 2026-07-18; internship-only option pending decision
 - official address signal: 北京市海淀区苏州街16号神州数码大厦5层
 - likely work locations from public careers: 北京 / 合肥, depending on role
 
 ## current hypothesis
+- The immediate constraint is no longer technical fit. After three interview rounds, the company said it can only offer an internship while the user remains enrolled as a doctoral student.
+- The company will not treat doctoral completion status (结业) as sufficient for full-time employment. Its stated threshold is issuance of both the doctoral graduation certificate and doctoral degree certificate (毕业证 + 学位证, colloquially “双证”).
 - HiDream.ai is a real visual multimodal foundation-model startup, not a generic outsourcing or thin wrapper company.
 - The company combines a strong founder/research pedigree, recent large financing, open-source model artifacts, and aggressive commercialization in image/video generation, marketing content, and film/short-drama tooling.
 - For the user, this is more relevant than Didi if the role is truly model training, data pipeline, evaluation, GPU reliability, or model-serving/training-platform work.
 - The biggest unknown is whether the specific role is training-engineering/platform work or a harder algorithm scientist role requiring direct visual generation model papers and large-scale pretraining ownership.
+
+## process update - 2026-07-18
+- Three interview rounds were completed.
+- The company said that, because the user is still enrolled and has not yet received the doctoral credentials, it will not sign a labor contract for a full-time role at this point; it can only provide an internship.
+- A doctoral completion certificate (博士结业证) does not satisfy the company's full-time entry requirement. The company requires both the doctoral graduation certificate and doctoral degree certificate before signing a labor contract.
+- This is recorded as an eligibility / timing block, not an interview failure. Whether to continue through the internship route is not yet decided.
+- Terminology:
+  - “双证” here means the graduate education credential pair: 毕业证书 (学历证书) + 学位证书.
+  - “结业” is not the same as “毕业”. Under the Ministry of Education's student-management rules, a student who completes the planned study but does not meet graduation requirements may receive a 结业证书; later conversion to a graduation or degree certificate depends on the school's rules.
+  - Avoid writing only “单证” in future recruiter communication because the term can refer to different one-certificate situations. Name the exact document instead: 结业证、毕业证 or 学位证.
+- Legal / market-practice caveat:
+  - The company's policy should not be generalized into a claim that every enrolled student in mainland China is legally barred from signing a labor contract. Chinese government legal-service guidance and court cases distinguish ordinary internship / work-study from employment intended to establish a labor relationship; enrolled status alone is not an absolute statutory bar.
+  - The practical screening lesson remains important: for mainland China full-time processes, ask before interviewing whether current doctoral enrollment is accepted and whether onboarding requires both the graduation and degree certificates.
 
 ## what I want to know
 - The exact JD: base model pretraining, post-training, data pipeline, eval, inference optimization, or product-side model integration.
@@ -135,12 +150,12 @@ privacy: public_safe
 - Is the role located in 北京 or 合肥, and how often does it require onsite work?
 
 ## decision
-- current recommendation: explore, but do not submit until the exact JD is captured.
-- reason: company background is credible and technically relevant, but role scope is still under-specified.
+- current recommendation: pause the full-time path; continue only if the internship terms have enough learning value and a credible conversion path after both certificates are issued.
+- reason: the company has made the full-time eligibility gate explicit after three rounds. The current available route is internship-only, and doctoral completion without both certificates will not unlock a labor contract.
 - next step:
-  - obtain the actual job description or recruiter message.
-  - verify location and team reporting line.
-  - rewrite the resume from the model-training/eval angle rather than the Didi platform angle.
+  - ask for the exact internship scope, compensation, expected duration, attendance requirement, and employment / insurance arrangement.
+  - ask whether there is a written or clearly defined conversion route once both the doctoral graduation and degree certificates are issued.
+  - decide whether the internship is worth the opportunity cost; do not treat a verbal future conversion possibility as a full-time offer.
 
 ## sources
 - https://hidreamai.com/
@@ -153,3 +168,7 @@ privacy: public_safe
 - https://arxiv.org/html/2505.22705v1
 - https://github.com/HiDream-ai/HiDream-I1
 - https://huggingface.co/HiDream-ai
+- https://hudong.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/P020211208551013106022.pdf
+- https://know.12348.gov.cn/s/relate/?qid=5a16cbe136aec516744901f9
+- https://www.sdcourt.gov.cn/dygrfy/369571/759377/44515055/index.html
+- https://www.mse.tsinghua.edu.cn/__local/D/8E/16/CE61CBB8A9FE87134F6AB13361E_A4292735_2448C.pdf

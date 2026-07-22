@@ -30,11 +30,7 @@ dist/
 /output/
 /outputs/
 /app/output/
-/target/**/*.html
-/target/**/*.txt
-/target/**/*.pdf
-/target/**/*.png
-/target/**/*.svg
+/target/
 
 # Ephemeral per-application execution state and rendered materials
 /targets/application-ops/*.toml
