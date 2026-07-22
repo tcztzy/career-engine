@@ -1,0 +1,32 @@
+{
+  "name": "career-engine-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local Electron dashboard for career-engine markdown fieldwork and LLM usage logs.",
+  "type": "module",
+  "main": "src/electron/main.mjs",
+  "scripts": {
+    "build": "vite build",
+    "start": "npm run build && electron .",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@agentclientprotocol/claude-agent-acp": "^0.47.0",
+    "@agentclientprotocol/codex-acp": "^0.0.46",
+    "@agentclientprotocol/sdk": "^0.26.0",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.468.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-leaflet": "^5.0.0",
+    "recharts": "^3.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.1",
+    "electron": "^42.4.1",
+    "vite": "^7.3.0"
+  },
+  "overrides": {
+    "esbuild": "^0.28.1"
+  }
+}

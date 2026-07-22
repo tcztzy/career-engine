@@ -1,8 +1,6 @@
 ---
 name: informational-interview
-description: Design a high-signal conversation that tests specific hypotheses about a target team, role, or company.
-version: 0.1.0
-author: Tang Ziya
+description: Use when the user can talk to someone near a target team, role, or company and needs a high-signal conversation that tests specific hypotheses.
 license: MIT
 ---
 

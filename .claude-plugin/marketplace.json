@@ -21,6 +21,15 @@
       ]
     },
     {
+      "name": "application-routing",
+      "description": "Choose the cleanest application path when adjacent roles may share one hiring loop.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/application-routing"
+      ]
+    },
+    {
       "name": "workplace-sensing",
       "description": "Read a team, manager, or company as a real work environment.",
       "source": "./",

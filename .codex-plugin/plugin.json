@@ -21,6 +21,7 @@
     "websiteURL": "https://github.com/tcztzy/career-engine",
     "defaultPrompt": [
       "Use career-engine to design a fieldwork plan for understanding whether a target team is actually healthy.",
+      "Use application-routing to decide which of these adjacent roles should be the primary application.",
       "Use career-engine to turn interview notes into a better model of real work.",
       "Use career-engine to turn my real work evidence into a cleaner LinkedIn and GitHub surface."
     ],

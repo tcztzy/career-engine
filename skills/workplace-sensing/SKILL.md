@@ -1,8 +1,6 @@
 ---
 name: workplace-sensing
-description: Read a team, manager, or company as a real work environment. Infer what is rewarded, what kinds of damage are likely, and what evidence is still missing.
-version: 0.1.0
-author: Tang Ziya
+description: Use when the user wants to read a team, manager, or company as a real work environment and infer what is rewarded, what damage is likely, and what evidence is still missing.
 license: MIT
 ---
 

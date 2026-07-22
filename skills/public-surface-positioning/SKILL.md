@@ -1,8 +1,6 @@
 ---
 name: public-surface-positioning
-description: Turn real work evidence into a clean public-facing surface for LinkedIn, GitHub, and optional X without drifting into performative self-promotion.
-version: 0.1.0
-author: Tang Ziya
+description: Use when the user has real work evidence and wants LinkedIn, GitHub, or optional X to become easier to read without performative self-promotion.
 license: MIT
 ---
 

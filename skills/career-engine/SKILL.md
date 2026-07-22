@@ -1,8 +1,6 @@
 ---
 name: career-engine
-description: Understand real work through field observation, informational interviews, workplace sensemaking, and slow career decision loops. Optimize for sociological contact with actual teams and institutions, not just application throughput.
-version: 0.1.0
-author: Tang Ziya
+description: Use when the user wants to understand real work through field observation, informational interviews, workplace sensemaking, or slow career decision loops rather than optimize only for application throughput.
 license: MIT
 metadata:
   hermes:
@@ -44,9 +42,17 @@ Do not default to:
 
 Detailed loop: `references/loop.md`
 
+Evidence rubric: `references/evidence-rubric.md`
+
+Target metadata for dashboards: `references/target-metadata.md`
+
+Markdown data protocols: `references/markdown-protocols.md`
+
 Recruiter scam triage: `references/recruiter-scam-triage.md`
 
 Infra GitHub fieldwork: `references/infra-github-fieldwork.md`
+
+Browser fieldwork: `references/browser-fieldwork.md`
 
 ## Default outputs
 
@@ -59,6 +65,9 @@ Prefer markdown outputs such as:
 - `signals.md`: manager/team/org clues from public artifacts
 - `decisions.md`: approach / avoid / revisit decisions with reasons
 - `recruiter-triage.md`: evidence note for suspicious inbound recruiter messages
+- `target-dossier.md`: target-specific evidence, routing, conversations, and decision state
+- `signal-ledger.md`: raw observations split from inference
+- `weekly-synthesis.md`: recurring loop for updating the work model
 
 ## Recommended practice modes
 
@@ -123,6 +132,44 @@ Produce:
 - minimal reply if continuing
 - classification: safe enough, proceed with constraints, do not engage, or report
 
+### 7. Application routing
+Use when several nearby roles may share the same recruiter, manager, team, or hiring loop.
+
+Produce:
+- primary role
+- roles to hold as context rather than apply to separately
+- shared-loop vs separate-loop judgment
+- evidence and missing facts
+- recruiter note if needed
+- decision: apply one / apply several separately / wait / do not apply
+
+Detailed skill: `../application-routing/SKILL.md`
+
+### 8. Weekly fieldwork synthesis
+Use when target notes are accumulating but the user's work model is not changing.
+
+Produce:
+- new evidence
+- decisions changed
+- good-work and bad-work model updates
+- repeated failure modes
+- vocabulary to fix
+- next week's smallest useful fieldwork actions
+
+### 9. Browser-assisted public signal gathering
+Use when the user needs public pages inspected but the work should stay portable across harnesses.
+
+Produce a markdown browser fieldwork request rather than a Python script or tool-specific automation plan. Specify:
+- target
+- starting sources
+- questions to answer
+- visible actions
+- signals to capture
+- stopping rules
+- expected markdown output
+
+Detailed protocol: `references/browser-fieldwork.md`
+
 ## Operating rules
 
 - Prefer direct observation over brand reputation.
@@ -130,14 +177,19 @@ Produce:
 - Prefer repeated weak signals over one polished narrative.
 - Always separate evidence from inference.
 - Track uncertainty explicitly.
+- Convert repeated target-level evidence into work-model updates.
 - A good output should make the user more reality-bound, not more excited by fantasy.
 
 ## Tool policy
 
 - Default to no execution.
 - Default artifacts are markdown.
+- Markdown-first does not mean markdown-only. Electron and ACP may exist as a minimum layer over files and external harnesses.
+- When web browsing is useful, describe the browser task in markdown and let the harness choose the browser or automation tool.
 - If a small helper is necessary, prefer `uvx` or `uv run` over assuming a prebuilt environment.
 - Do not create heavy app infrastructure unless the user explicitly asks.
+- Do not reimplement Codex, Claude Code, or future harnesses inside career-engine.
+- Do not call OpenAI, Anthropic, or other provider SDKs directly from career-engine app code; live LLM calls should go through ACP.
 
 ## Minimal session recipe
 
@@ -147,6 +199,7 @@ When invoked, do this:
 3. list 3-7 evidence questions
 4. produce a short fieldwork plan
 5. define the decision update rule: what would make us pursue, pause, or avoid
+6. if multiple nearby roles exist, route to one clean application path before drafting anything
 
 ## Good framing line
 

@@ -1,3 +1,13 @@
+---
+schema: work-model.v1
+id: work-model
+updated: YYYY-MM-DD
+confidence: low | medium | high
+primary_positive_pattern:
+primary_negative_pattern:
+privacy: private
+---
+
 # work-model
 
 ## good work

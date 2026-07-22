@@ -1,0 +1,42 @@
+# Local secrets and machine-specific configuration
+.env
+.env.*
+!.env.example
+
+# OS and editor noise
+.DS_Store
+*.swp
+*.log
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+# JavaScript dependencies and build output
+node_modules/
+dist/
+
+# Browser harness state and uploads
+.playwright-mcp/
+
+# Local ACP/runtime observability output
+/logs/
+
+# Reproducible render/build artifacts
+/tmp/
+/output/
+/outputs/
+/app/output/
+/target/**/*.html
+/target/**/*.txt
+/target/**/*.pdf
+/target/**/*.png
+/target/**/*.svg
+
+# Ephemeral per-application execution state and rendered materials
+/targets/application-ops/*.toml
+!/targets/application-ops/policy.toml
+/targets/application-ops/materials/

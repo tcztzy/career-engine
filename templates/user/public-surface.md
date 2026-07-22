@@ -1,3 +1,12 @@
+---
+schema: public-surface.v1
+id: public-surface
+updated: YYYY-MM-DD
+primary_axis:
+surface: linkedin | github | x | portfolio | combined
+privacy: public_safe
+---
+
 # public-surface
 
 ## core axis

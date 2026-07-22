@@ -1,8 +1,6 @@
 ---
 name: post-interview-analysis
-description: Analyze what an interview actually revealed about the team, manager, role, and process. Distinguish polite surface talk from real evidence and update the target model.
-version: 0.1.0
-author: Tang Ziya
+description: Use when the user has fresh interview or process notes and needs to distinguish polite surface talk from real evidence about the team, manager, role, or process.
 license: MIT
 ---
 

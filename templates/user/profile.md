@@ -1,3 +1,14 @@
+---
+schema: profile.v1
+id: user-profile
+updated: YYYY-MM-DD
+career_phase: exploration | active_search | interviewing | offer_decision | pause
+primary_axis:
+location_mode: remote | hybrid | onsite | relocation_possible | constrained
+visa_mode: needs_sponsorship | no_sponsorship_needed | uncertain
+privacy: private
+---
+
 # profile
 
 ## current phase
