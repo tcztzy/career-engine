@@ -1,0 +1,17 @@
+schema = "application-policy.v1"
+cooldown_months = 6
+freshness_days = 3
+resume_max_pages = 2
+
+# Only a statement on the exact job page passes by default. Add another scope
+# deliberately if a company-wide immigration policy is acceptable.
+accepted_immigration_evidence_scopes = ["exact_role"]
+allowed_required_languages = ["English"]
+
+# Empty means no country allow-list. Prefer explicit canonical country names.
+allowed_countries = []
+low_priority_countries = []
+
+# Optional path, resolved relative to this file, to an existing Markdown table
+# headed "## Company freeze ledger".
+legacy_freeze_markdown = ""

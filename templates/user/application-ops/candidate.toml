@@ -1,0 +1,42 @@
+schema = "application-candidate.v1"
+
+company = ""
+company_group = ""
+role = ""
+job_url = ""
+application_url = ""
+planned_route = ""
+country = ""
+city = ""
+
+# Live-role evidence
+verified_on = "YYYY-MM-DD"
+role_live = false
+posting_language = "English"
+required_languages = ["English"]
+language_evidence = ""
+
+# Values: explicit_yes | explicit_no | unknown
+visa_sponsorship = "unknown"
+relocation = "unknown"
+# Use explicit_yes only when the current role explicitly hires from the
+# candidate's current country without requiring relocation or a work visa.
+global_remote_employment = "unknown"
+immigration_evidence_scope = "exact_role"
+immigration_evidence = ""
+immigration_evidence_url = ""
+
+# One-company/one-role routing decision
+selected_for_company = false
+company_roles_compared = 0
+
+# External Gmail connector/manual search records the result; the CLI generates
+# the deterministic query. Values: not_checked | clear | prior_application_found
+gmail_dedupe_result = "not_checked"
+gmail_dedupe_checked_on = "YYYY-MM-DD"
+dedupe_terms = []
+
+# Relative paths resolve from this candidate file.
+resume_path = ""
+resume_visual_reviewed = false
+resume_reviewed_on = "YYYY-MM-DD"

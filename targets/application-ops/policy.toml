@@ -1,0 +1,46 @@
+schema = "application-policy.v1"
+cooldown_months = 6
+freshness_days = 3
+resume_max_pages = 2
+
+accepted_immigration_evidence_scopes = ["exact_role"]
+allowed_required_languages = ["English"]
+
+allowed_countries = [
+  "United States",
+  "Canada",
+  "United Kingdom",
+  "Ireland",
+  "France",
+  "Germany",
+  "Netherlands",
+  "Belgium",
+  "Luxembourg",
+  "Switzerland",
+  "Austria",
+  "Denmark",
+  "Sweden",
+  "Norway",
+  "Finland",
+  "Iceland",
+  "Spain",
+  "Portugal",
+  "Italy",
+  "Czech Republic",
+  "Australia",
+  "New Zealand",
+  "Japan",
+  "South Korea",
+  "Singapore",
+]
+low_priority_countries = ["Japan", "South Korea", "Singapore"]
+
+legacy_freeze_markdown = "../global-visa-relocation-job-research-2026-07-17.md"
+
+[route_limits.yc_work_at_a_startup]
+max_submissions = 5
+period = "platform_defined_week"
+require_preflight_ready = true
+require_single_best_company_role = true
+require_top_remaining_yc_fit = true
+prefer_non_quota_official_route = true
