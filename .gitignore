@@ -21,6 +21,7 @@ dist/
 
 # Browser harness state and uploads
 .playwright-mcp/
+.playwright-cli/
 
 # Local ACP/runtime observability output
 /logs/

@@ -3,7 +3,7 @@ schema: job_market_scan.v1
 id: city-visa-relocation-job-research-2026-07-18
 title: London, Paris, Amsterdam, Berlin, Munich, Copenhagen and US visa/relocation job research
 kind: job_market_scan
-status_updated: 2026-07-22
+status_updated: 2026-07-24
 privacy: private
 ---
 
@@ -65,7 +65,7 @@ privacy: private
 | 2 | [Dust — Software Engineer](https://jobs.ashbyhq.com/dust/ec0ae613-e480-4d93-b89f-1d6a89db9766) | 4.5 | A | work-permit 流程和最高 €10k relocation；公司语言英语 | 第一批 |
 | 3 | [Escape — AI Engineer, Security Research](https://standout.work/jobs/3383a49f-8b23-4e58-bdf3-8b735312092a) | 4.4 | closed / stale | 2026-07-19 当前官方职位板已无该 AI Security Research 岗；现有 Senior Full Stack 虽在招，但职位页没有 relocation/visa 承诺，且要求 5+ 年 TypeScript/Svelte/GraphQL/Postgres 深度 | 不替换投递；等待明确 sponsorship 的新岗位 |
 | 4 | [Akur8 — Machine Learning Engineer](https://relocate.me/france/paris/akur8/machine-learning-engineer-9613) | 4.3 | R | 页面明确非欧盟候选可 sponsorship、relocation，但标为 unverified relocation package | 先找官方 requisition；学历条件匹配后再投 |
-| 5 | [amo — Software Engineer, Backend, Rust](https://jobs.ashbyhq.com/amo/9ccad4ce-cc07-4955-b4a0-ca96af3577a5/) | 4.2 | A | sponsored visa、住房和搬迁代理；明确 French not required | 优先投 |
+| 5 | [amo — Software Engineer, Backend, Rust](https://jobs.ashbyhq.com/amo/9ccad4ce-cc07-4955-b4a0-ca96af3577a5/) | 4.2 | rejected / frozen | sponsored visa、住房和搬迁代理；明确 French not required；2026-07-22 面试前收到通用 closer-match 拒信，无具体反馈 | 集团冻结至 2027-01-19，不改投相邻岗位 |
 | 6 | [LexiFi — Software Engineer, OCaml](https://www.lexifi.com/careers/software_engineer/) | 4.1 | A | 官方职位写明 international candidates、visa/work-permit support；工程团队英语 | 适合用 Rust/编译器学习能力切入 |
 | 7 | [Gorgias — Backend Engineer, Python](https://relocate.me/france/paris/gorgias/backend-engineer-python-5938) | 4.0 | R | relocation 源明确 visa sponsorship + relocation expenses；需确认当前官方岗位 | 刷新后再定制 |
 | 8 | [Swan — Confirmed Software Engineer, Team Payment](https://relocate.me/france/paris/swan/confirmed-software-engineer-team-payment-9686) | 3.9 | R | 英语日常工作、relocation available；页面把 package 标为 unverified | 必须书面确认工作许可 |
@@ -107,7 +107,7 @@ privacy: private
 | # | 公司 — 唯一岗位 | 适配度 | 证据 | 签证/语言核验 | 动作 |
 | ---: | --- | ---: | --- | --- | --- |
 | 1 | [Scalable Capital — AI Platform Engineer (m/f/x)](https://jobs.smartrecruiters.com/ScalableGmbH/744000138264394-ai-platform-engineer-m-f-x-) | 4.7 | submitted / frozen | 官方精确岗位明确 `International relocation support is provided if required`；英文职位与申请表，无第二语言要求 | 2026-07-19 SmartRecruiters 成功页确认提交，邮件 `19f7853a58efe62e` 确认收件；冻结至 2027-01-19 |
-| 2 | [The Exploration Company — Backend Engineer](https://jobs.ashbyhq.com/the-exploration-company/a3b37d1f-202f-4a5b-a01e-9b838f655428/) | 4.6 | A | 官方职位明确 relocation 和 visa support；英文，无德语要求 | 已于 2026-07-19 成功投递；冻结至 2027-01-19 |
+| 2 | [The Exploration Company — Backend Engineer](https://jobs.ashbyhq.com/the-exploration-company/a3b37d1f-202f-4a5b-a01e-9b838f655428/) | 4.6 | rejected / frozen | 官方职位明确 relocation 和 visa support；英文，无德语要求 | 2026-07-24 在面试前被拒；无候选人特定原因或重投期限；邮件 `19f8ff4d1cb5cc93`；集团冻结至 2027-01-19 |
 | 3 | [QuantCo — Software Engineer](https://jobs.lever.co/quantco-/16bbc741-38b5-498f-a871-c5ccca08e092/apply) | 4.8 | A | 官方表单明确 relocation including visa sponsorship/housing；Munich 可选；Business English，German 非必需 | 已于 2026-07-19 成功投递；邮件 `19f772f42f18b92f` 确认；冻结至 2027-01-19 |
 | 4 | [NavVis — CI/CD & DevOps Engineer](https://relocate.me/germany/munich/navvis/ci-cd-devops-engineer-4524) | 4.2 | R | relocation 岗位库列 visa services；需刷新官方职位 | 刷新 |
 | 5 | [Censhare — DevOps Engineer](https://relocate.me/germany/munich/-enshare/devops-engineer-959) | 4.0 | R | relocation 岗位库列 visa services；英语职位 | 刷新 |
@@ -180,10 +180,10 @@ privacy: private
 8. Planlab
 9. Seamflow
 10. ClaimSorted
-11. The Exploration Company
+11. The Exploration Company（2026-07-24 申请审查拒绝，不再活跃）
 12. Dust
 
-第二轮再处理 Optiver、Notify、Scope AI、amo、LexiFi、QuantCo。`B` 先发确认邮件；`R` 先找到官方 requisition，找不到就从队列删除，不为凑数投历史链接。
+第二轮再处理 Optiver、Notify、Scope AI、LexiFi、QuantCo。amo 已于 2026-07-22、Payrails 已于 2026-07-23、The Exploration Company 已于 2026-07-24 在面试前被拒，三者均冻结至 2027-01-19，不再进入本轮队列。Payrails 用“内部重新校准岗位范围、暂停招聘、未来可能再联系”的委婉措辞结束了当前流程；没有活跃岗位或下一步，因此按软拒绝处理。`B` 先发确认邮件；`R` 先找到官方 requisition，找不到就从队列删除，不为凑数投历史链接。
 
 ## PayPay 错误与全局去重修正
 
@@ -196,7 +196,7 @@ privacy: private
 
 同样的集团归一化也用于 New10/ABN AMRO、Vimcar/Shiftmove 等候选。
 
-## 冷冻与流程暂停清单
+## 冷冻与流程阻塞清单
 
 以下集团不在 80 个候选中：NVIDIA、Mistral AI、JetBrains、n8n、SF Compute、Resolve AI、Docker、TwelveLabs、Multiverse Computing、PayPay group、Callosum、Apollo Research、Profound、Sequence、Money Forward、Cartesia、Browser Use、Wallapop、Reducto、Magentic、Merciv、Mujin、ParadeDB、Luminal、Prodigal、DatologyAI、Qonto、DeepSeek。
 

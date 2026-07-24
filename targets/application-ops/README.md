@@ -10,9 +10,24 @@ For each new company, copy
 record observed evidence, and run the preflight command documented in
 `skills/application-routing/references/deterministic-application-operations.md`.
 
-Only new receipt-backed applications or explicit process holds are appended to
-`application-ledger.csv`. This avoids a risky bulk rewrite of the current private
-application queue.
+Only new receipt-backed applications, employer status updates, or explicit route
+holds are appended to `application-ledger.csv`. This avoids a risky bulk rewrite
+of the current private application queue.
+
+## Employer-language classification
+
+Classify the candidate's operational state, not only the employer's literal
+phrasing. If an email says hiring is paused, the role is being recalibrated, the
+profile will be kept on file, or the company may reconnect in the future, but
+provides no active role, next interview step, or concrete resumption checkpoint,
+record the application as `rejected` and closed. Preserve the employer's stated
+reason in the event note without treating courtesy language as an active
+candidacy.
+
+Use `process_hold` only when the application remains active and the employer
+provides a concrete continuation condition or expected resumption checkpoint.
+Use a route hold when submission itself was blocked and no authoritative receipt
+exists.
 
 The five pre-existing no-receipt holds for Sim, Photoroom, OpenArt, HENNGE, and
 Spellbrush were migrated once so preflight does not forget them. Route holds use

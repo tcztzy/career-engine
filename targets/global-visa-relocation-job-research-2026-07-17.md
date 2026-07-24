@@ -3,7 +3,7 @@ schema: job_market_scan.v1
 id: global-visa-relocation-job-research-2026-07-17
 title: Global English-only visa/relocation job research
 kind: job_market_scan
-status_updated: 2026-07-21
+status_updated: 2026-07-24
 privacy: private
 ---
 
@@ -14,7 +14,7 @@ privacy: private
 - **第一批六家公司：** Adaptive ML、AGI Inc.、Applied Compute、Sygaldry、Preference Model、Seamflow。每家公司只保留一个岗位，岗位页均有明确的签证、移民或工作许可支持证据。
 - **最可能过简历筛选：** Adaptive ML 和 AGI Inc.。两者的硬要求最接近现有证据，不需要把研究集群经验包装成大规模生产平台所有权。
 - **技术匹配最高但需要诚实处理缺口：** Applied Compute。Agent sandbox、隔离、编排、审计和浏览器自动化几乎逐字匹配，但当前没有 Firecracker/gVisor/Kata 的生产证据。
-- **美国以外的优先选择：** Adaptive ML（巴黎）、Seamflow（伦敦）、Scope AI（伦敦）、amo（巴黎）。Dust（巴黎）已于 2026-07-21 在简历筛选阶段被拒，不再是活跃流程；澳洲的 Neara 和 Pluralis 技术匹配强，但级别偏高。
+- **美国以外的优先选择：** Adaptive ML（巴黎）、Seamflow（伦敦）、Scope AI（伦敦）。Dust（巴黎）已于 2026-07-21 在简历筛选阶段被拒；amo（巴黎）也于 2026-07-22 在申请审查阶段被拒，两者都不再是活跃流程。澳洲的 Neara 和 Pluralis 技术匹配强，但级别偏高。
 - **亚洲只作备选：** Givery 是本轮最好的日本候选；新加坡和韩国没有找到同时满足岗位匹配与岗位级明确 sponsorship 的更强样本。
 - **冻结规则已落地：** 大多数最近已投公司的最早解冻日集中在 2027-01-07 至 2027-01-17；NVIDIA 最早为 2026-11-16。PayPay Card 明确要求等待一年，因此单独延长至 2027-07-18。没有成功回执的表单失败单列为流程暂停，不伪装成已投递。
 
@@ -50,7 +50,7 @@ This scan keeps **one role per company**. A company is frozen for six calendar m
 | 6 | [Seamflow — Applied AI Engineer](https://jobs.ashbyhq.com/seamflow/072e72dc-09ac-4823-a20c-717f0651fab7) | London | 4.6 | medium-high | Visa sponsorship is available and relocation/visa costs are fully covered; English only. | Production agents, function calling, structured outputs, evals, failure analysis, Python, TypeScript/React, and end-to-end workflow ownership fit the agent-runtime portfolio. | Limited evidence of a user-facing AI feature operated at startup production pace. |
 | 7 | [Dust — Software Engineer](https://jobs.ashbyhq.com/dust/ec0ae613-e480-4d93-b89f-1d6a89db9766) | Paris | 4.5 | medium-high | Up to EUR 10k relocation support plus residence/work-permit procedures; the page says English is the company language. | TypeScript, Rust, Kubernetes, Terraform/Helm, Postgres, vector search, observability, and enterprise agents make this a better company choice than a narrower infrastructure opening. | Terraform/Helm and large multi-tenant SaaS ownership are adjacent rather than direct. |
 | 8 | [Scope AI — Software Engineer](https://jobs.ashbyhq.com/getscope/0097b394-ef7e-4beb-95d7-5312642fb9da) | London | 4.4 | medium-high | Exact role offers global visa sponsorship; English only. | Context engineering, multimodal inputs, a workflow builder between Retool/Webflow/n8n, and end-to-end product ownership fit the full-stack agent lane. | More product/customer work and less systems depth than the strongest portfolio evidence. |
-| 9 | [amo — Software Engineer, Backend (Rust)](https://jobs.ashbyhq.com/amo/9ccad4ce-cc07-4955-b4a0-ca96af3577a5/) | Paris | 4.2 | medium | Sponsored visa, one month of housing, relocation agency, and paperwork support; explicitly says French is not required. | Rust backend, networking, data synchronization, distributed systems, and production failure triage are the best amo match. | Consumer-mobile synchronization and production Kafka/Cassandra depth are new domains; five days on site. |
+| 9 | [amo — Software Engineer, Backend (Rust)](https://jobs.ashbyhq.com/amo/9ccad4ce-cc07-4955-b4a0-ca96af3577a5/) | Paris | 4.2 | rejected / frozen | Sponsored visa, one month of housing, relocation agency, and paperwork support; explicitly says French is not required. | Rust backend, networking, data synchronization, distributed systems, and production failure triage were the best amo match; the application was rejected before interview on 2026-07-22 with no specific gap. | Preserve consumer-mobile synchronization and production Kafka/Cassandra depth as unconfirmed screen risks; keep the company cooldown through 2027-01-19. |
 | 10 | [Duffel — Travel Support Engineer (Backend)](https://jobs.lever.co/duffel/147feb5b-f57e-4e8e-b62b-b24154dac24c) | London | 4.0 | medium-high | Exact posting offers visa sponsorship; English only. | Microsoft support engineering plus full-stack tooling and LLM-support-assistant work creates a credible, differentiated story. | Less AI infrastructure and more operational/product support than the primary wedge. |
 
 ## Referral first or selective stretch
@@ -97,15 +97,33 @@ The dates below use the latest known successful application date. The company be
 | 2027-01-07 | Mistral AI, JetBrains, n8n |
 | 2027-01-13 | SF Compute, Resolve AI |
 | 2027-01-14 | TwelveLabs, Multiverse Computing, Docker |
-| 2027-01-16 | Callosum, Apollo Research, Profound, Sequence, Money Forward, Cartesia, Browser Use, Wallapop, Reducto |
-| 2027-01-17 | Magentic, Merciv, Mujin, ParadeDB, Luminal, Prodigal, DatologyAI, Qonto |
+| 2027-01-16 | Callosum, Profound, Sequence, Money Forward, Cartesia, Browser Use, Wallapop, Reducto |
+| 2027-01-17 | Magentic, Merciv, Mujin, ParadeDB, Luminal, Prodigal, Qonto |
 | 2027-01-18 | Dedalus Labs, Duffel, Dust, Loadwise, Metaview, Monzo, Optiver, Resolution, Solstice, Solve Intelligence |
-| 2027-01-19 | METR, Magic, HUD, The Exploration Company, Capable Labs, Subsets, QuantCo, Periodic Labs, JustPlay GmbH, Payrails GmbH, Giga, Juicebox, Midpage, Scalable Capital / Scalable GmbH, Poly, Karumi, InspectMind AI, Anara, Deepnote, Scott AI, Sapling.ai, Reaktor |
+| 2027-01-19 | METR, Magic, HUD, The Exploration Company, Capable Labs, Subsets, QuantCo, Periodic Labs, JustPlay GmbH, Payrails GmbH, Giga, Juicebox, Midpage, Scalable Capital / Scalable GmbH, Poly, Karumi, InspectMind AI, Anara, Deepnote, Scott AI, Sapling.ai, Reaktor, amo |
+| 2027-01-22 | Apollo Research (rejection email explicitly permits reapplication in 6-12 months) |
 | 2027-07-18 | PayPay group, including PayPay Card (company explicitly requires one year before reapplication; group-level deduplication is the user's rule) |
+| 2027-07-24 | DatologyAI (rejection email explicitly recommends waiting at least 12 months before reapplying) |
 
 Reaktor rejected the Senior Fullstack Developer application before interview on 2026-07-21. The email gives only high application volume and limited interview capacity as general context, explicitly provides no individual feedback, and states no reapplication period; keep the existing six-month application cooldown rather than inventing a longer employer rule.
 
 Dust rejected the Software Engineer application before interview on 2026-07-21. Gmail message `19f83b14d1e8b192` says Dust moved forward with candidates whose experience more closely matched the role's specific requirements, but it identifies no requirement and gives no candidate-specific feedback. The email states no reapplication period, so retain the existing cooldown through 2027-01-18 rather than inferring a cause or a longer employer rule.
+
+amo rejected the Software Engineer, Backend (Rust) application before interview on 2026-07-22. Gmail message `19f8a0994303eccc` uses generic closer-match wording, identifies no candidate-specific gap, invites future careers-page checks, and says the company will retain the application. Keep the existing cooldown through 2027-01-19 rather than inferring that Rust, mobile synchronization, Kafka/Cassandra, onsite work, or sponsorship was the deciding factor.
+
+Apollo Research rejected the Backend Software Engineer (Research team) application after CV review in Gmail message `19f8a9fec9ff6198`, received 2026-07-23 00:19 CST. The email gives no specific rejection reason, suggests BlueDot Impact as one optional AI-safety development route, and explicitly permits reapplication in 6-12 months. Use the later evidence-based reopen date 2027-01-22.
+
+Money Forward rejected the AI Engineer (AI Agent Platform Development), ERP application at document screening in Gmail message `19f88a06dc2e20fd`, received 2026-07-22 15:00 CST. It gives no candidate-specific reason or reapplication period. Retain the existing Money Forward cooldown through 2027-01-16 rather than inferring an agent-platform, enterprise SaaS, Japanese-language, visa, or location failure.
+
+Multiverse Computing rejected the Senior MLOps Engineer (Training & Inference Optimization) application before interview in Gmail message `19f8f5e0dc1cd651`, received 2026-07-23 22:25 CST. It says other profiles aligned more closely with all aspects of the role but identifies no specific gap or reapplication period. Retain the cooldown through 2027-01-14.
+
+The Exploration Company rejected the Backend Engineer application before interview in Gmail message `19f8ff4d1cb5cc93`, received 2026-07-24 01:10 CST. It says the company chose other candidates from a strong applicant group and provides no candidate-specific reason or reapplication period. Retain the cooldown through 2027-01-19.
+
+METR rejected the application after background review in Gmail message `19f8fffc82891a72`, received 2026-07-24 01:22 CST. The result email gives no specific gap and does not repeat the role title; exact prior receipt `19f76bdbb19f0140` and the workspace's single known METR application support mapping it to Member of Technical Staff, Evaluation Execution. Retain the cooldown through 2027-01-19.
+
+DatologyAI rejected the Software Engineer, Infrastructure application after resume review in Gmail message `19f90595379f2017`, received 2026-07-24 03:00 CST. It gives no specific gap but explicitly recommends waiting at least 12 months before reapplying. That employer instruction overrides the prior six-month freeze: do not reapply before 2027-07-24.
+
+Payrails operationally rejected the Senior Backend Engineer application before interview in Gmail message `19f8fab991baea05`, received 2026-07-23 23:50 CST. The company framed the closure as a hiring pause while it recalibrates the role scope, disclaimed any judgment about the candidate's qualifications, and retained the application for possible future matching. Because there is no active role or next step, record this as a soft rejection rather than a process hold. Retain the cooldown through 2027-01-19.
 
 ### Process holds, not completed applications
 
