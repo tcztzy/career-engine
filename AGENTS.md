@@ -5,6 +5,12 @@
 - Optimize for understanding real workplaces, teams, incentives, and power relations.
 - Treat job search as one possible output, not the center.
 
+## Branch status
+- `main` is the only active integration branch.
+- Do not start new work from branches listed below; they are retained only as historical pointers after their commits were integrated into `main`.
+- Inactive branches:
+  - `codex/google-cloud-recruiter-call` and `origin/codex/google-cloud-recruiter-call` — integrated into `main` on 2026-07-24.
+
 ## Constraints
 - Do not assume the user machine has a development environment.
 - Prefer no code execution.
