@@ -5,21 +5,21 @@ title: Google Cloud Platform - Professional Services GPU / AI Infra
 kind: team
 company: Google Cloud Platform
 team: Professional Services
-source: recruiter
+source: internal_referral
 stage: screening
 outcome: active
 decision: pursue
 reason_code: fit_strong
-status_updated: 2026-07-23
-last_event_date: 2026-07-23
-last_event: recruiter_contact
-last_event_note: Recruiter confirmed the company is Google Cloud Platform and scheduled a phone conversation for 2026-07-23 at 15:00 China Standard Time.
+status_updated: 2026-07-27
+last_event_date: 2026-07-27
+last_event: referral_update
+last_event_note: Official Google Recruiting email confirmed acceptance of Ian Chen's referral invitation, allowing up to three referred applications within 30 days.
 fit_level: strong
 priority: high
 work_surfaces: [gpu_kernel, ai_infra, google_cloud, kubernetes, professional_services, customer_delivery]
 risk_flags: [formal_role_unknown, employment_entity_unknown, gcp_product_depth_gap, kubernetes_depth_gap, customer_project_scope_unclear, location_unconfirmed]
 locations: [beijing_china, shanghai_china, shenzhen_china]
-next_action: attend_recruiter_call
+next_action: select_referral_roles
 privacy: private_stub
 ---
 
@@ -27,8 +27,13 @@ privacy: private_stub
 
 ## current status
 
+- 2026-07-27: accepted Ian Chen's official Google referral invitation.
+- The accepted invitation allows applications to **up to 3 Google jobs within 30 days**. Applications must use the invitation route and `tcztzy@gmail.com`.
+- The referrer will receive high-level application-status updates for one year. A recruiter can later add or remove the referral from an open application.
+- Ian's referral note describes an open Google role for a **senior engineer/architect** with strong experience in **infrastructure provisioning, DevOps, and cloud enterprise design**.
+- No exact requisition ID, official title, level, location, or application receipt is recorded yet.
 - 2026-07-23: recruiter confirmed that the company is Google Cloud Platform.
-- Next event: recruiter phone conversation at **2026-07-23 15:00 CST (Asia/Shanghai, UTC+8)**.
+- A recruiter phone conversation was scheduled for **2026-07-23 15:00 CST (Asia/Shanghai, UTC+8)**, but this record does not yet contain its outcome.
 - Original sourcing route: a friend circulated a Professional Services opening seeking a hands-on expert across GPU kernel development, AI infrastructure, cloud, Kubernetes, and customer projects.
 - Exact requisition title, level, hiring entity, reporting line, and official JD remain unknown.
 - Chinese resume: `/Users/tcztzy/GitHub/resume/resume-cloud-gpu-ai-infra-cn.pdf`
@@ -36,9 +41,18 @@ privacy: private_stub
 
 ## current hypothesis
 
-This is now a high-priority recruiter screen, not a generic networking lead. The technical bundle maps to the user's strongest combined evidence: inspectable CUDA C++ kernel work in `miniprot-rs`, A800/H800 AI workloads, BioNeMo/Evo2 and SGLang/vLLM infrastructure, multi-cloud deployment and diagnosis, and Microsoft customer production support.
+This is now an official Google referral route, not a generic networking lead. The referrer's wording strengthens the match around infrastructure provisioning, DevOps, and enterprise cloud design. The broader technical bundle still maps to the user's strongest combined evidence: inspectable CUDA C++ kernel work in `miniprot-rs`, A800/H800 AI workloads, BioNeMo/Evo2 and SGLang/vLLM infrastructure, multi-cloud deployment and diagnosis, and Microsoft customer production support.
 
-The call must still establish whether this is direct Google Cloud Professional Services/Consulting headcount, a contractor or partner role delivering GCP projects, or a recruiter using “Google Cloud Platform” as the customer/project label. Do not infer Google employment until the recruiter states the employing entity and requisition.
+The official invitation proves that a Googler referred the user into Google's application system. It does not by itself connect the referral to this exact Professional Services target or identify a requisition. The next decision is therefore which live role or roles should consume the three available referral applications.
+
+## referral evidence
+
+| date | source | observed fact |
+| --- | --- | --- |
+| 2026-07-27 | Google Recruiting email `19fa23dbea183036` | Ian Chen invited the user to apply and described a senior engineer/architect opening centered on infrastructure provisioning, DevOps, and enterprise cloud design. |
+| 2026-07-27 | Google Recruiting email `19fa2476c86c9e52` | Google confirmed the invitation was accepted and granted a 30-day window for up to three referred applications. |
+
+The invitation URLs are intentionally not copied into this note. Open them from the source emails so the referral token remains in Gmail.
 
 ## evidence matrix
 
@@ -100,4 +114,10 @@ Do not claim to be a full-stack GKE platform owner. Use the narrower and more de
 
 ## next action
 
-Attend the 15:00 recruiter call. Capture the exact employer, requisition, level, team, technical work split, location, interview loop, and the recruiter's wording about any gaps. Update this note immediately after the call before doing deeper GCP preparation.
+Before spending a referral slot:
+
+1. Open the accepted-invitation email and inspect current Google roles through its referral link.
+2. Shortlist only roles whose minimum qualifications clearly match; compare all candidates before selecting up to three.
+3. Prefer the exact infrastructure / DevOps / enterprise-cloud role Ian referenced if it is identifiable and live.
+4. Record the requisition ID, official title, level, location, team, job URL, tailored resume, and submission receipt for every application.
+5. Ask the recruiter or Ian for the exact requisition if the intended role cannot be identified from the live listings.
