@@ -7,29 +7,29 @@ company: Mistral AI
 team: Research Platform / Research Engineering
 role: Research Platform Engineer
 source: official_job_board
-stage: applied
-outcome: active
-decision: pursue
-reason_code: fit_strong
-status_updated: 2026-07-17
-last_event_date: 2026-07-03
-last_event: applied
-last_event_note: Lever confirmation email received on 2026-07-03 for the Research Platform Engineer application; no later status email was found through 2026-07-17.
+stage: closed
+outcome: rejected
+decision: closed
+reason_code: application_rejected
+status_updated: 2026-07-29
+last_event_date: 2026-07-29
+last_event: closed
+last_event_note: Mistral declined the application after review, saying other candidates aligned more closely with current needs but naming no specific gap.
 fit_level: strong
-priority: high
+priority: none
 work_surfaces: [research_platform, research_ci, gpu_infra, developer_tooling, observability, visa_sponsorship]
 risk_flags: [relocation_required, visa_path_unknown, bazel_gap, formal_sre_title_gap, production_scale_gap]
-next_action: wait_for_recruiter_then_verify_paris_visa_path_and_research_platform_scorecard
-privacy: public_safe
+next_action: preserve_as_screening_calibration_and_recheck_after_2027_01_07
+privacy: private_stub
 ---
 
 # Mistral AI - Research Platform Engineer
 
 ## current hypothesis
 
-This is a strong Europe AI-lab target because the role sits directly on the user's best current wedge: research platform infrastructure, reproducible GPU workloads, research CI, Python/Rust tooling, developer environments, structured logs, failed-run triage, and researcher-facing automation.
+Rejected at application review on 2026-07-29, before interview. Mistral said it chose candidates whose qualifications were more closely aligned with its current needs, but named no specific skill, experience, or eligibility gap.
 
-The main risk is not topic mismatch. It is whether Mistral's first screen expects a more conventional SRE / DevOps / developer-experience profile with 5+ years of formal platform ownership, on-call, Bazel, infrastructure-as-code, and large-team internal-tool adoption.
+Research platform infrastructure, reproducible GPU workloads, research CI, Python/Rust tooling, developer environments, structured logs, failed-run triage, and researcher-facing automation remain useful calibration. Formal SRE / DevOps ownership, Bazel, on-call scope, platform scale, and relocation remain unconfirmed screen risks rather than proven rejection causes.
 
 ## application record
 
@@ -42,12 +42,15 @@ The main risk is not topic mismatch. It is whether Mistral's first screen expect
   - `/Users/tcztzy/GitHub/resume/resume-mistral-research-platform.typ`
   - `/Users/tcztzy/GitHub/resume/resume-mistral-research-platform.pdf`
 - positioning used: research platform infrastructure, research CI, GPU evaluation infrastructure, technical documentation, researcher-facing automation, and inspectable failures
+- outcome: rejected at application review on 2026-07-29
+- result email: `19fad15df390d5e9`
 
-## mailbox status audit - 2026-07-17
+## mailbox status audit - 2026-07-29
 
-- Gmail contains the Mistral AI Lever receipt dated 2026-07-03 for `Research Platform Engineer`.
-- No recruiter contact, interview invitation, rejection, or other later status email for this role was found through 2026-07-17.
-- Keep the application active; the confirmation question is resolved, while visa and relocation feasibility still need a recruiter signal.
+- Gmail contains the exact Mistral AI Lever receipt `19f26bd27f5e640c`, dated 2026-07-03, for `Research Platform Engineer`.
+- Result email `19fad15df390d5e9`, received 2026-07-29, says Mistral reviewed the background and experience and chose other candidates whose qualifications aligned more closely with current needs.
+- The result email does not name the role. The exact prior receipt and the workspace's single known Mistral application support mapping it to Research Platform Engineer.
+- Keeping the resume on file for possible future opportunities is closure language, not an active candidacy.
 
 ## what I want to know
 
@@ -74,9 +77,8 @@ The main risk is not topic mismatch. It is whether Mistral's first screen expect
 
 ### uncertainty
 
-- Actual visa / relocation feasibility from mainland China is not confirmed by a recruiter.
-- Lever independently confirmed receipt on 2026-07-03; no later status email was found in the 2026-07-17 audit.
-- The role may screen for deeper formal SRE, DevOps, Bazel, or on-call production ownership than the resume can show.
+- Actual visa / relocation feasibility from mainland China was never confirmed by a recruiter.
+- The email gives no candidate-specific gap, so deeper formal SRE, DevOps, Bazel, on-call production ownership, seniority, visa, language, location, and compensation remain hypotheses rather than established causes.
 
 ## workplace read
 
@@ -116,10 +118,9 @@ Weaker fit if the first screen requires:
 
 ## decision
 
-- current recommendation: pursue actively.
-- next step: wait for recruiter response.
-- if contacted: first verify visa/relocation path, then probe whether the loop values research-platform execution over formal SRE title history.
-- if rejected: preserve this as a calibration case for whether European AI labs screen research-infra evidence from a PhD setting as credible platform-engineering experience.
+- current recommendation: close the active process.
+- next step: no follow-up; preserve as screening calibration and retain the existing Mistral cooldown through 2027-01-07.
+- reconsider only for a materially different role or a warm route that can validate whether research-infra evidence from a PhD setting counts as credible platform-engineering experience.
 
 ## sources
 

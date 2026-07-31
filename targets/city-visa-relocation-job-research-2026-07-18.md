@@ -3,7 +3,7 @@ schema: job_market_scan.v1
 id: city-visa-relocation-job-research-2026-07-18
 title: London, Paris, Amsterdam, Berlin, Munich, Copenhagen and US visa/relocation job research
 kind: job_market_scan
-status_updated: 2026-07-24
+status_updated: 2026-07-28
 privacy: private
 ---
 
@@ -76,7 +76,7 @@ privacy: private
 
 | # | 公司 — 唯一岗位 | 适配度 | 证据 | 签证/语言核验 | 动作 |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [Optiver — AI Engineer](https://optiver.com/working-at-optiver/career-opportunities/8313105002/) | 4.5 | A | 官方职位明确 visa sponsorship 与 relocation；英文 | 优先投，准备高强度系统面试 |
+| 1 | [Optiver — Software Engineer, Research Infrastructure](https://www.optiver.com/join-us/jobs/technology/amsterdam/software-engineer-research-infrastructure/) | 4.5 | rejected / frozen | 官方职位明确 visa sponsorship 与 relocation；英文，无荷兰语要求 | 2026-07-24 在面试前被拒；高申请量、无个人反馈或重投期限；邮件 `19f94ac0658ffbe0`；集团冻结至 2027-01-18 |
 | 2 | [Mollie — Senior Software Engineer](https://relocate.me/the-netherlands/amsterdam/mollie/senior-software-engineer-relocation-within-eu-7349) | 3.9 | R | 页面列 visa services，但标题偏向 EU 内搬迁 | 先确认中国申请人资格 |
 | 3 | [Stream — Lead Backend Engineer](https://jobs.ashbyhq.com/stream/d20972bd-6368-4741-9316-30e97936e0a0) | 3.8 | A | 官方职位明确 Amsterdam visa sponsorship/relocation；无荷兰语要求 | 级别偏高，referral 优先 |
 | 4 | [Plaid — Experienced Software Engineer, Product](https://relocate.me/the-netherlands/amsterdam/plaid/experienced-software-engineer-product-8079) | 3.8 | R | relocation 岗位库列 visa services；需刷新 Plaid 官方 ATS | 刷新 |
@@ -108,7 +108,7 @@ privacy: private
 | ---: | --- | ---: | --- | --- | --- |
 | 1 | [Scalable Capital — AI Platform Engineer (m/f/x)](https://jobs.smartrecruiters.com/ScalableGmbH/744000138264394-ai-platform-engineer-m-f-x-) | 4.7 | submitted / frozen | 官方精确岗位明确 `International relocation support is provided if required`；英文职位与申请表，无第二语言要求 | 2026-07-19 SmartRecruiters 成功页确认提交，邮件 `19f7853a58efe62e` 确认收件；冻结至 2027-01-19 |
 | 2 | [The Exploration Company — Backend Engineer](https://jobs.ashbyhq.com/the-exploration-company/a3b37d1f-202f-4a5b-a01e-9b838f655428/) | 4.6 | rejected / frozen | 官方职位明确 relocation 和 visa support；英文，无德语要求 | 2026-07-24 在面试前被拒；无候选人特定原因或重投期限；邮件 `19f8ff4d1cb5cc93`；集团冻结至 2027-01-19 |
-| 3 | [QuantCo — Software Engineer](https://jobs.lever.co/quantco-/16bbc741-38b5-498f-a871-c5ccca08e092/apply) | 4.8 | A | 官方表单明确 relocation including visa sponsorship/housing；Munich 可选；Business English，German 非必需 | 已于 2026-07-19 成功投递；邮件 `19f772f42f18b92f` 确认；冻结至 2027-01-19 |
+| 3 | [QuantCo — Software Engineer](https://jobs.lever.co/quantco-/16bbc741-38b5-498f-a871-c5ccca08e092/apply) | 4.8 | rejected / frozen | 官方表单明确 relocation including visa sponsorship/housing；Munich 可选；Business English，German 非必需 | 2026-07-28 在面试前被拒，距投递 9 个自然日；邮件 `19fa462848f27e48` 以其他候选人更匹配和高申请量为由，不提供个人反馈或重投期限，并称决定适用于所有已申请岗位；冻结至 2027-01-19 |
 | 4 | [NavVis — CI/CD & DevOps Engineer](https://relocate.me/germany/munich/navvis/ci-cd-devops-engineer-4524) | 4.2 | R | relocation 岗位库列 visa services；需刷新官方职位 | 刷新 |
 | 5 | [Censhare — DevOps Engineer](https://relocate.me/germany/munich/-enshare/devops-engineer-959) | 4.0 | R | relocation 岗位库列 visa services；英语职位 | 刷新 |
 | 6 | [KPIT — Big Data Engineer](https://relocate.me/germany/munich/kpit/big-data-engineer-3844) | 3.8 | R | relocation 岗位库列 visa services；需刷新 | 刷新 |
@@ -141,7 +141,7 @@ privacy: private
 | 3 | [AGI Inc. — ML Platform & Infrastructure Engineer](https://jobs.ashbyhq.com/agi-inc/1e65df30-c05a-4657-acfc-21981aa36301) | San Francisco | 4.9 | A | 官方职位明确 immigration + relocation；GPU、vLLM、eval、CLI 高匹配 |
 | 4 | [Sygaldry Technologies — ML Infrastructure Engineer](https://jobs.ashbyhq.com/sygaldry-technologies/9a2a55d3-676c-46e9-a78c-253e1468ce92/) | San Francisco | 4.9 | A | 官方职位明确 visa support；HPC/混合云/研究者平台高匹配 |
 | 5 | [Thinking Machines Lab — Research Engineer, Infrastructure, Inference](https://job-boards.greenhouse.io/thinkingmachines/jobs/5013924008) | San Francisco | 4.9 | A | 官方职位明确 visa + relocation；竞争强，准备一次高质量投递 |
-| 6 | [Preference Model — MTS, Machine Learning Capabilities](https://jobs.ashbyhq.com/Preference-Model/44344932-4180-43d9-8659-245f1a535414/) | SF / Seattle | 4.8 | A | 官方职位明确 sponsorship + relocation；RL environments/evals/系统编程 |
+| 6 | [Preference Model — MTS, Software Engineering Capabilities](https://jobs.ashbyhq.com/Preference-Model) | SF / Seattle / Toronto | 4.8 | rejected / frozen | 实际投递岗位明确 sponsorship + relocation；2026-07-28 在面试前被拒，距投递 9 个自然日；邮件 `19fa477ebc98d818` 仅提到大量强候选人，无候选人特定反馈或重投期限；冻结至 2027-01-19 |
 | 7 | [HUD — Platform Engineer](https://jobs.ashbyhq.com/hud/5b1a07ef-befc-44b1-8471-afd74c8803d7) | San Francisco | 4.8 | A | 官方职位明确 US visa + relocation；补 Terraform/EKS 证据 |
 | 8 | [Periodic Labs — Product Engineer](https://jobs.ashbyhq.com/periodic-labs/d88a6590-a2fa-48c5-86bc-61612b5bb0bc) | Menlo Park | 5.0 | A | 官方职位明确 visa sponsorship；scientist-agent supervision、科研工作流、工具编排与 eval feedback 是同公司最佳匹配；已于 2026-07-19 成功投递，冻结至 2027-01-19 |
 | 9 | [Revamp — Founding Engineer, AI Infra & Data Pipeline](https://www.workatastartup.com/jobs/78257) | San Francisco | 4.8 | A | YC 当前记录为 Will sponsor；已有定向简历与 target note |
@@ -174,7 +174,7 @@ privacy: private
 2. Adaptive ML
 3. AGI Inc.
 4. Sygaldry Technologies
-5. Preference Model
+5. Preference Model（2026-07-28 申请审查拒绝，不再活跃）
 6. Anthropic
 7. Thinking Machines Lab
 8. Planlab
@@ -183,7 +183,7 @@ privacy: private
 11. The Exploration Company（2026-07-24 申请审查拒绝，不再活跃）
 12. Dust
 
-第二轮再处理 Optiver、Notify、Scope AI、LexiFi、QuantCo。amo 已于 2026-07-22、Payrails 已于 2026-07-23、The Exploration Company 已于 2026-07-24 在面试前被拒，三者均冻结至 2027-01-19，不再进入本轮队列。Payrails 用“内部重新校准岗位范围、暂停招聘、未来可能再联系”的委婉措辞结束了当前流程；没有活跃岗位或下一步，因此按软拒绝处理。`B` 先发确认邮件；`R` 先找到官方 requisition，找不到就从队列删除，不为凑数投历史链接。
+第二轮再处理 Notify、Scope AI、LexiFi。Optiver 已于 2026-07-24 在面试前被拒，邮件只提到高申请量并拒绝提供个人反馈；保留原冻结期至 2027-01-18。JustPlay 已于 2026-07-27 在面试前被拒，邮件只称选择了其他候选人，没有候选人特定反馈或重投期限；保留原冻结期至 2027-01-19。QuantCo 与 Preference Model 均于 2026-07-28 在面试前被拒，距 2026-07-19 投递均为 9 个自然日；两封邮件均以高申请量或强候选人池作一般说明，没有候选人特定原因或重投期限，保留冻结期至 2027-01-19。amo 已于 2026-07-22、Payrails 已于 2026-07-23、The Exploration Company 已于 2026-07-24 在面试前被拒，三者均冻结至 2027-01-19，不再进入本轮队列。Payrails 用“内部重新校准岗位范围、暂停招聘、未来可能再联系”的委婉措辞结束了当前流程；没有活跃岗位或下一步，因此按软拒绝处理。`B` 先发确认邮件；`R` 先找到官方 requisition，找不到就从队列删除，不为凑数投历史链接。
 
 ## PayPay 错误与全局去重修正
 

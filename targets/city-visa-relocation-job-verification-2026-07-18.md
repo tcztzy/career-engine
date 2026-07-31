@@ -3,7 +3,7 @@ schema: job_market_scan.v1
 id: city-visa-relocation-job-verification-2026-07-18
 title: Live English visa and relocation role verification
 kind: job_market_scan
-status_updated: 2026-07-24
+status_updated: 2026-07-28
 privacy: private
 supersedes: city-visa-relocation-job-research-2026-07-18
 ---
@@ -12,7 +12,7 @@ supersedes: city-visa-relocation-job-research-2026-07-18
 
 ## 结论
 
-截至 2026-07-24，按“公司集团唯一、官方页面仍开放、明确提供签证/工签/移民支持、英语可工作且不要求第二语言、未命中已知冷冻期”复核后，当前共保留 **61 个**仍开放或本轮已投后冻结的岗位；IO Interactive、Spherecast、Notify 与 Cardboard 的索引岗位均在官网刷新时确认关闭，Zag/Antigen 因官方邮箱无法投递且用户决定停止申请而移出。amo、N26、Payrails 与 The Exploration Company 均已在面试前被拒并继续冻结至 2027-01-19；其中 Payrails 的邮件以岗位范围调整和招聘暂停为理由结束当前流程，按软拒绝处理：
+截至 2026-07-28，按“公司集团唯一、官方页面仍开放、明确提供签证/工签/移民支持、英语可工作且不要求第二语言、未命中已知冷冻期”复核后，当前共保留 **62 个**仍开放或本轮已投后冻结的岗位；IO Interactive、Spherecast、Notify 与 Cardboard 的索引岗位均在官网刷新时确认关闭，Zag/Antigen 因官方邮箱无法投递且用户决定停止申请而移出。Optiver 已于 2026-07-24 在面试前被拒并继续冻结至 2027-01-18；JustPlay 已于 2026-07-27、QuantCo 与 Preference Model 已于 2026-07-28 在面试前被拒并继续冻结至 2027-01-19；amo、N26、Payrails 与 The Exploration Company 均已在面试前被拒并继续冻结至 2027-01-19；其中 Payrails 的邮件以岗位范围调整和招聘暂停为理由结束当前流程，按软拒绝处理：
 
 | 地区 | 用户最低要求 | 硬复核通过 | 缺口 |
 | --- | ---: | ---: | ---: |
@@ -22,8 +22,8 @@ supersedes: city-visa-relocation-job-research-2026-07-18
 | 柏林 | 10 | 6 | 4 |
 | 慕尼黑 | 10 | 3 | 7 |
 | 哥本哈根 | 10 | 2 | 8 |
-| 美国 | 20 | 33 | 0 |
-| **合计** | **80** | **61** | **32（按城市分别计算）** |
+| 美国 | 20 | 34 | 0 |
+| **合计** | **80** | **62** | **32（按城市分别计算）** |
 
 五个欧洲城市未达到最低数，不是停止搜索，而是搜索后的真实结果。职位已关闭、只在聚合页出现、只问“是否需要 sponsorship”但没有承诺、只提供搬家费却要求现有工作权、或要求法语/德语/丹麦语的岗位均不计数。
 
@@ -67,7 +67,7 @@ Doctolib、Akur8、Pigment、Aqemia、BlaBlaCar 等没有在当前官方职位�
 
 | # | 公司 — 唯一岗位 | 签证/搬迁证据 | 语言证据 | 适配判断 |
 | ---: | --- | --- | --- | --- |
-| 1 | [Optiver — Software Engineer, Research Infrastructure](https://www.optiver.com/join-us/jobs/technology/amsterdam/software-engineer-research-infrastructure/) | `role`：relocation package + visa sponsorship | 英语岗位，无荷兰语要求 | research infra 高匹配 |
+| 1 | [Optiver — Software Engineer, Research Infrastructure](https://www.optiver.com/join-us/jobs/technology/amsterdam/software-engineer-research-infrastructure/) | `role`：relocation package + visa sponsorship | 英语岗位，无荷兰语要求 | 2026-07-24 在面试前被拒；仅提及高申请量，无个人反馈或重投期限；邮件 `19f94ac0658ffbe0`；集团冻结至 2027-01-18 |
 | 2 | [EVENTIM Benelux — Backend Engineer, Python](https://careers.eventim.nl/o/senior-backend-engineer-python) | `role`：relocation budget + visa sponsorship + 30% ruling support | 页面明确 English；无荷兰语要求 | Python、支付、流量系统匹配 |
 | 3 | [Reaktor — Senior Fullstack Developer](https://www.reaktor.com/careers/senior-fullstack-developer-amsterdam) | [`policy`](https://www.reaktor.com/careers/locations/amsterdam)：签证及伴侣费用、机票、临时住房、找房支持 | `role`：fluent verbal and written English | 全栈/平台匹配；咨询属性明显 |
 
@@ -79,7 +79,7 @@ Stream 与 myTomorrows 已显示 `Job not found`；Reaktor 旧 AI Developer URL 
 | ---: | --- | --- | --- | --- |
 | 1 | [Loadwise — Platform & Integration Engineer](https://loadwise.ai/careers) | `role`：full visa sponsorship + relocation assistance | 该岗位要求清晰英语沟通；德语仅出现在另一能源岗位 | platform/integration/observability 很匹配 |
 | 2 | [Payrails — Senior Backend Engineer](https://jobs.ashbyhq.com/payrails/d5a82e6a-2adc-4a82-8e78-730199a68639) | `role`：本人及家属 visa + relocation | `role`：proficient English | 2026-07-23 软拒绝：公司以内部重新校准岗位范围、暂停招聘为理由结束当前流程；没有活跃岗位或下一步；冻结至 2027-01-19 |
-| 3 | [JustPlay — Developer Experience Engineer](https://jobs.ashbyhq.com/justplay-gmbh/a738403a-6f44-41ca-b2c2-6c05b293bab6) | `role`：relocation package including visa support | `role`：fluent English | 8 个现岗中唯一 Engineering 岗位；已于 2026-07-19 成功投递，邮件 `19f774d8ec47d266` 确认收件；如实披露无多租户 GKE/Istio/ArgoCD/Helm 生产负责经验；冻结至 2027-01-19 |
+| 3 | [JustPlay — Developer Experience Engineer](https://jobs.ashbyhq.com/justplay-gmbh/a738403a-6f44-41ca-b2c2-6c05b293bab6) | `role`：relocation package including visa support | `role`：fluent English | 2026-07-27 在面试前被拒；邮件 `19fa261a0131e5f6` 仅称选择了其他候选人，没有候选人特定缺口或重投期限；冻结至 2027-01-19 |
 | 4 | [N26 — Backend Engineer – Core Systems](https://n26.com/en-eu/careers/positions/8035334) | `role`：relocation package with visa support | `role`：full professional proficiency in English；无德语或其他第二语言要求 | 2026-07-23 在下一阶段前被拒；无候选人特定原因或重投期限；同日 LinkedIn 的 AI Engineer 职位提醒不是雇主邀约；集团冻结至 2027-01-19 |
 | 5 | [Delivery Hero — Senior Software Engineer, ReactJS](https://careers.deliveryhero.com/job/senior-software-engineer-reactjs-logistics-service-experience-in-berlin-germany-jid-9213) | [`policy`](https://careers.deliveryhero.com/relocation-hub)：官方 relocation hub 提供签证/落地支持 | 英语岗位；无德语要求 | 偏前端，低优先 |
 | 6 | [Superhuman — Software Engineer, Front-End](https://job-boards.greenhouse.io/grammarly/jobs/5856195) | `role`：relocation bonus、legal/visa、临时住房、搬家和机票 | 英语岗位；无德语要求 | 偏前端，低优先 |
@@ -91,7 +91,7 @@ Ostrom、旧 Superhuman Ashby、Augustus 均已关闭。Zalando 只写 relocatio
 | # | 公司 — 唯一岗位 | 签证/搬迁证据 | 语言证据 | 适配判断 |
 | ---: | --- | --- | --- | --- |
 | 1 | [The Exploration Company — Backend Engineer](https://jobs.ashbyhq.com/the-exploration-company/a3b37d1f-202f-4a5b-a01e-9b838f655428/) | `role`：relocation assistance including visa sponsorship where applicable | 英语岗位；无德语要求 | 2026-07-24 在面试前被拒；无候选人特定原因或重投期限；邮件 `19f8ff4d1cb5cc93`；集团冻结至 2027-01-19 |
-| 2 | [QuantCo — Software Engineer](https://jobs.lever.co/quantco-/16bbc741-38b5-498f-a871-c5ccca08e092) | [`form`](https://jobs.lever.co/quantco-/16bbc741-38b5-498f-a871-c5ccca08e092/apply)：明确 offer relocation support including visa sponsorship、housing assistance and more；Munich 可选 | 要求 Business English；German 仅 beneficial、非必需 | 当前公司岗位中比 Cloud Engineer 更贴合 Python/Django、SQL、CI/CD、跨平台应用与客户反馈；已于 2026-07-19 成功投递，邮件 `19f772f42f18b92f` 确认收件；冻结至 2027-01-19 |
+| 2 | [QuantCo — Software Engineer](https://jobs.lever.co/quantco-/16bbc741-38b5-498f-a871-c5ccca08e092) | [`form`](https://jobs.lever.co/quantco-/16bbc741-38b5-498f-a871-c5ccca08e092/apply)：明确 offer relocation support including visa sponsorship、housing assistance and more；Munich 可选 | 要求 Business English；German 仅 beneficial、非必需 | 2026-07-28 在面试前被拒，距投递 9 个自然日；邮件 `19fa462848f27e48` 以其他候选人更匹配和高申请量为一般说明，不提供个人反馈或重投期限，并称决定适用于所有已申请岗位；冻结至 2027-01-19 |
 | 3 | [Scalable Capital — AI Platform Engineer (m/f/x)](https://jobs.smartrecruiters.com/ScalableGmbH/744000138264394-ai-platform-engineer-m-f-x-) | `role`：明确 `International relocation support is provided if required` | 英文职位与申请表；无第二语言要求；德语课是福利 | 比同公司的 AI Software Engineer 更直接匹配 yallm 多供应商网关、MCP、agent tracing、治理、可观测性与平台可靠性；已于 2026-07-19 通过 SmartRecruiters 成功投递，邮件 `19f7853a58efe62e` 确认收件；冻结至 2027-01-19 |
 
 Emidat 明确“优先不需要签证者，只是对需要者开放”，不等于确认提供 sponsorship，列为条件项而不计数。
@@ -106,7 +106,7 @@ Emidat 明确“优先不需要签证者，只是对需要者开放”，不等�
 
 Everllence 与 Shape 的签证信息仍来自二手页面；Veo/H1 只询问工作许可需求；Tactile 当前没有适合的开放工程岗位，因此均不计数。
 
-## 美国：34
+## 美国：35 个记录（34 个硬复核通过）
 
 美国职位通常不写“工作语言为英语”；此处统一标准是官方职位和申请表均为英语、没有任何第二语言要求。签证/移民支持必须直接写在当前职位页。
 
@@ -146,8 +146,9 @@ Everllence 与 Shape 的签证信息仍来自二手页面；Veo/H1 只询问工�
 | 32 | [Karumi — Product Engineer (Full-Stack)](https://www.ycombinator.com/companies/karumi/jobs/ISjUPEb-product-engineer-full-stack) | San Francisco / New York | 当前精确 YC 岗位明确 `Will sponsor`，并写明为合格候选人提供签证赞助 | 七个现岗中该岗位的 3+ 年门槛及 React/TypeScript、Python、LLM integrations、AWS、browser automation 与端到端用户功能最贴合；已通过官网公开创始人邮箱投递，Gmail `SENT` `19f78c930b6195c8` 核验；冻结至 2027-01-19 |
 | 33 | [InspectMind AI — Software Engineer, AI Plan Checker](https://www.ycombinator.com/companies/inspectmind-ai/jobs/jQNra64-software-engineer-build-the-world-s-best-ai-plan-checker) | San Francisco / Remote | 当前精确 YC 岗位明确 `Will sponsor` | 公司当前唯一岗位；2-5+ 年生产代码、全栈前后端/AI、Claude Code/Codex、质量与安全、降低误报和生成可信结果与 SwarmX、Elwood 和评测证据直接匹配；已通过官网公开创始人邮箱投递，Gmail `SENT` `19f78cf130108a53` 核验；冻结至 2027-01-19 |
 | 34 | [David AI — Product Engineer](https://www.ycombinator.com/companies/david-ai/jobs/nBFCaze-product-engineer) | San Francisco | 当前精确 YC 岗位明确 `Will sponsor` | 九个现岗中唯一 1+/2+ 年的全栈产品路线；研究者工具、数据管道、LLM/DSP 学习和快速产品迭代与现有证据最直接；support inbox 已拒绝申请，YC 正式 `Send` 又触发每周 5 次上限，岗位仍为 `Apply` 且 Inbox 无会话；未投递、不冻结公司，等待配额重置或有效替代渠道 |
+| 35 | [Preference Model — Member of Technical Staff, Software Engineering Capabilities](https://jobs.ashbyhq.com/Preference-Model) | San Francisco / Seattle / Toronto | 实际投递岗位明确 `Visa sponsorship & relocation support available` | 2026-07-19 成功投递；2026-07-28 在面试前被拒，距投递 9 个自然日；邮件 `19fa477ebc98d818` 仅称申请量巨大且候选人池很强，没有候选人特定缺口或重投期限；冻结至 2027-01-19 |
 
-Preference Model、Lindy、Egra、Panoptive 以及 HUD/Hinoki 的旧 URL 已关闭或失效；HUD 与 Hinoki 已换成同公司当前唯一最适合岗位，Panoptive 当前公司页为零岗位。xAI/SpaceX、Mistral、NVIDIA、Docker、SF Compute、Resolve、Twelve Labs、Cartesia、DatologyAI 等命中已知投递冷冻期，不在当前计数中。DatologyAI 于 2026-07-24 拒绝申请并明确建议至少 12 个月后再投，因此冷冻期延长至 2027-07-24。
+Preference Model 的旧 Machine Learning Capabilities URL、Lindy、Egra、Panoptive 以及 HUD/Hinoki 的旧 URL 已关闭或失效；Preference Model 后续改投当前 Software Engineering Capabilities 岗位并于 2026-07-28 在面试前被拒，已单独计入上表；HUD 与 Hinoki 已换成同公司当前唯一最适合岗位，Panoptive 当前公司页为零岗位。xAI/SpaceX、Mistral、NVIDIA、Docker、SF Compute、Resolve、Twelve Labs、Cartesia、DatologyAI 等命中已知投递冷冻期，不在当前计数中。DatologyAI 于 2026-07-24 拒绝申请并明确建议至少 12 个月后再投，因此冷冻期延长至 2027-07-24。
 
 ## 第二轮缺口检索审计
 
